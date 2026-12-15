@@ -1,25 +1,25 @@
-Updated (UTC): 2026-12-15T13:10:44.847596+00:00
-[12:59:27] Dictionary words loaded: 63746
-[12:59:28] GoDaddy metadata.json ok, 12 json.zip names found
-[13:00:04] GoDaddy all_biddable_auctions.json.zip:all_biddable_auctions.json -> 605367 records
-[13:00:59] GoDaddy all_expiring_auctions.json.zip:all_expiring_auctions.json -> 892706 records
-[13:01:20] GoDaddy all_listings_ending_today.json.zip:all_listings_ending_today.json -> 336490 records
-[13:01:24] GoDaddy auctions_ending_today.json.zip:auctions_ending_today.json -> 49151 records
-[13:01:28] GoDaddy auctions_ending_tomorrow.json.zip:auctions_ending_tomorrow.json -> 60914 records
-[13:01:45] GoDaddy closeout_listings.json.zip:closeout_listings.json -> 287339 records
-[13:01:45] GoDaddy record keys seen: ['domainName', 'link', 'auctionType', 'auctionEndTime', 'price', 'numberOfBids', 'domainAge', 'pageviews', 'valuation', 'isAdult', 'majesticTf', 'majesticCf', 'majesticBacklinks', 'majesticReferringDomains', 'exactMatchTlds', 'keywordRegistrations', 'developedTlds', 'semrushAs', 'semrushReferringDomains', 'semrushBacklinks', 'semrushIndexedPages', 'semrushTopReferringDomains', 'semrushSearchVolume', 'semrushCpc']
-[13:01:46] Dynadot CSV columns: ['Domain', 'Bid Price', 'Bid Price Currency', 'Bids', 'Bidders', 'Renewal Price', ' Renewal Price Currency', 'End Time', 'End Timestamp', 'Revenue', 'Revenue Currency', 'Visitors', 'Links', 'Age', ' DotDb Tld Count', ' Appraisal', ' Appraisal Currency', ' Is Pre Auction']
-[13:02:11] Dynadot: 505666 records
-[13:02:11] Namecheap: skipped (NAMECHEAP_MARKET_API_KEY secret not set)
-[13:02:11] DropCatch file Auction_Domains_AllAuctions_2026-12-15.csv, columns: ['Domain', 'TLD', 'Type', 'Auction End']
-[13:02:12] DropCatch auction: 44215 records
-[13:02:13] DropCatch file Dropping_Domains_All_2026-12-15.csv, columns: ['Domain', 'TLD', 'Type', 'Drop Date']
-[13:02:26] DropCatch backorder: 738433 records
-[13:02:26] Total records downloaded: 3520281
-[13:02:28] Keyword demand map: 1196046 keywords
-[13:02:43] Eligible before quotas: {'GoDaddy': 12369, 'Dynadot': 2580}
-[13:02:43] Dropped for reversed word order: 177
-[13:10:44] Archive history: 352/400 names checked in 482s
-[13:10:44] Archive sample errors: ['HTTP Error 429: Too Many Requests']
-[13:10:44] Shortlist by source: {'GoDaddy': 220, 'Dynadot': 100, 'DropCatch': 80}
-[13:10:44] Shortlist: 400 buy candidates (.com/.si <= $50; DropCatch <= $60), 0 .ai watch names (out of 2179547 unique domains). Took 677s
+Updated (UTC): 2026-12-15T20:03:40.979144+00:00
+[19:52:50] Dictionary words loaded: 63746
+[19:52:50] GoDaddy metadata.json ok, 12 json.zip names found
+[19:53:26] GoDaddy all_biddable_auctions.json.zip:all_biddable_auctions.json -> 772863 records
+[19:54:14] GoDaddy all_expiring_auctions.json.zip:all_expiring_auctions.json -> 1037370 records
+[19:54:30] GoDaddy all_listings_ending_today.json.zip:all_listings_ending_today.json -> 325384 records
+[19:54:34] GoDaddy auctions_ending_today.json.zip:auctions_ending_today.json -> 60877 records
+[19:54:37] GoDaddy auctions_ending_tomorrow.json.zip:auctions_ending_tomorrow.json -> 59567 records
+[19:54:49] GoDaddy closeout_listings.json.zip:closeout_listings.json -> 264507 records
+[19:54:49] GoDaddy record keys seen: ['domainName', 'link', 'auctionType', 'auctionEndTime', 'price', 'numberOfBids', 'domainAge', 'pageviews', 'valuation', 'isAdult', 'majesticTf', 'majesticCf', 'majesticBacklinks', 'majesticReferringDomains', 'exactMatchTlds', 'keywordRegistrations', 'developedTlds', 'semrushAs', 'semrushReferringDomains', 'semrushBacklinks', 'semrushIndexedPages', 'semrushTopReferringDomains', 'semrushSearchVolume', 'semrushCpc']
+[19:54:51] Dynadot CSV columns: ['Domain', 'Bid Price', 'Bid Price Currency', 'Bids', 'Bidders', 'Renewal Price', ' Renewal Price Currency', 'End Time', 'End Timestamp', 'Revenue', 'Revenue Currency', 'Visitors', 'Links', 'Age', ' DotDb Tld Count', ' Appraisal', ' Appraisal Currency', ' Is Pre Auction']
+[19:55:09] Dynadot: 482884 records
+[19:55:09] Namecheap: skipped (NAMECHEAP_MARKET_API_KEY secret not set)
+[19:55:11] DropCatch file Auction_Domains_AllAuctions_2026-12-15.csv, columns: ['Domain', 'TLD', 'Type', 'Auction End']
+[19:55:11] DropCatch auction: 46439 records
+[19:55:12] DropCatch file Dropping_Domains_All_2026-12-15.csv, columns: ['Domain', 'TLD', 'Type', 'Drop Date']
+[19:55:22] DropCatch backorder: 738433 records
+[19:55:22] Total records downloaded: 3788324
+[19:55:24] Keyword demand map: 1190477 keywords
+[19:55:36] Eligible before quotas: {'GoDaddy': 12303, 'Dynadot': 2525}
+[19:55:36] Dropped for reversed word order: 180
+[20:03:40] Archive history: 383/400 names checked in 484s
+[20:03:40] Archive sample errors: ['HTTP Error 429: Too Many Requests', 'HTTP Error 429: Too Many Requests', 'HTTP Error 429: Too Many Requests', 'HTTP Error 429: Too Many Requests', 'HTTP Error 429: Too Many Requests']
+[20:03:40] Shortlist by source: {'GoDaddy': 220, 'Dynadot': 100, 'DropCatch': 80}
+[20:03:40] Shortlist: 400 buy candidates (.com/.si <= $50; DropCatch <= $60), 0 .ai watch names (out of 2303640 unique domains). Took 651s
