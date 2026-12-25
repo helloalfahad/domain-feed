@@ -1,26 +1,26 @@
-Updated (UTC): 2026-12-24T21:46:18.145480+00:00
-[21:27:03] Dictionary words loaded: 63746
-[21:27:04] GoDaddy metadata.json ok, 12 json.zip names found
-[21:27:54] GoDaddy all_biddable_auctions.json.zip:all_biddable_auctions.json -> 949299 records
-[21:29:05] GoDaddy all_expiring_auctions.json.zip:all_expiring_auctions.json -> 1326445 records
-[21:29:31] GoDaddy all_listings_ending_today.json.zip:all_listings_ending_today.json -> 478893 records
-[21:29:36] GoDaddy auctions_ending_today.json.zip:auctions_ending_today.json -> 101747 records
-[21:29:40] GoDaddy auctions_ending_tomorrow.json.zip:auctions_ending_tomorrow.json -> 76216 records
-[21:30:00] GoDaddy closeout_listings.json.zip:closeout_listings.json -> 377146 records
-[21:30:00] GoDaddy record keys seen: ['domainName', 'link', 'auctionType', 'auctionEndTime', 'price', 'numberOfBids', 'domainAge', 'pageviews', 'valuation', 'isAdult', 'majesticTf', 'majesticCf', 'majesticBacklinks', 'majesticReferringDomains', 'exactMatchTlds', 'keywordRegistrations', 'developedTlds', 'semrushAs', 'semrushReferringDomains', 'semrushBacklinks', 'semrushIndexedPages', 'semrushTopReferringDomains', 'semrushSearchVolume', 'semrushCpc']
-[21:30:00] Dynadot CSV failed: HTTP Error 403: Forbidden
-[21:30:00] Namecheap: skipped (NAMECHEAP_MARKET_API_KEY secret not set)
-[21:30:01] DropCatch file Auction_Domains_AllAuctions_2026-12-24.csv, columns: ['Domain', 'TLD', 'Type', 'Auction End']
-[21:30:02] DropCatch auction: 38705 records
-[21:30:02] DropCatch file Dropping_Domains_All_2026-12-24.csv, columns: ['Domain', 'TLD', 'Type', 'Drop Date']
-[21:30:12] DropCatch backorder: 756075 records
-[21:30:12] Total records downloaded: 4104526
-[21:30:14] Keyword demand map: 1177569 keywords
-[21:30:26] Eligible before quotas: {'GoDaddy': 14875}
-[21:30:26] Dropped for reversed word order: 139
-[21:38:31] Archive history: 331/400 names checked in 485s
-[21:38:31] Archive sample errors: ['HTTP Error 429: Too Many Requests', 'HTTP Error 429: Too Many Requests', 'HTTP Error 429: Too Many Requests', 'HTTP Error 429: Too Many Requests', 'HTTP Error 429: Too Many Requests']
-[21:38:33] Hand-reg: 500 demand keywords to check (exact keyword in 3-80 extensions)
-[21:46:18] Hand-reg: checked 200 in 464s; 0 .com and 118 .si available; 0 .com unknown
-[21:46:18] Shortlist by source: {'GoDaddy': 320, 'DropCatch': 80}
-[21:46:18] Shortlist: 400 buy candidates (.com/.si <= $50; DropCatch <= $60), 0 .ai watch names (out of 2119798 unique domains). Took 1154s
+Updated (UTC): 2026-12-25T07:25:15.171262+00:00
+[07:05:47] Dictionary words loaded: 63746
+[07:05:47] GoDaddy metadata.json ok, 12 json.zip names found
+[07:06:44] GoDaddy all_biddable_auctions.json.zip:all_biddable_auctions.json -> 949299 records
+[07:08:04] GoDaddy all_expiring_auctions.json.zip:all_expiring_auctions.json -> 1326445 records
+[07:08:33] GoDaddy all_listings_ending_today.json.zip:all_listings_ending_today.json -> 478893 records
+[07:08:39] GoDaddy auctions_ending_today.json.zip:auctions_ending_today.json -> 101747 records
+[07:08:45] GoDaddy auctions_ending_tomorrow.json.zip:auctions_ending_tomorrow.json -> 76216 records
+[07:09:07] GoDaddy closeout_listings.json.zip:closeout_listings.json -> 377146 records
+[07:09:07] GoDaddy record keys seen: ['domainName', 'link', 'auctionType', 'auctionEndTime', 'price', 'numberOfBids', 'domainAge', 'pageviews', 'valuation', 'isAdult', 'majesticTf', 'majesticCf', 'majesticBacklinks', 'majesticReferringDomains', 'exactMatchTlds', 'keywordRegistrations', 'developedTlds', 'semrushAs', 'semrushReferringDomains', 'semrushBacklinks', 'semrushIndexedPages', 'semrushTopReferringDomains', 'semrushSearchVolume', 'semrushCpc']
+[07:09:07] Dynadot CSV failed: HTTP Error 403: Forbidden
+[07:09:07] Namecheap: skipped (NAMECHEAP_MARKET_API_KEY secret not set)
+[07:09:08] DropCatch file Auction_Domains_AllAuctions_2026-12-24.csv, columns: ['Domain', 'TLD', 'Type', 'Auction End']
+[07:09:08] DropCatch auction: 39899 records
+[07:09:09] DropCatch file Dropping_Domains_All_2026-12-24.csv, columns: ['Domain', 'TLD', 'Type', 'Drop Date']
+[07:09:22] DropCatch backorder: 756075 records
+[07:09:22] Total records downloaded: 4105720
+[07:09:24] Keyword demand map: 1177569 keywords
+[07:09:39] Eligible before quotas: {'GoDaddy': 14875}
+[07:09:39] Dropped for reversed word order: 139
+[07:18:00] Archive history: 132/400 names checked in 501s
+[07:18:00] Archive sample errors: ['HTTP Error 503: Service Unavailable', 'HTTP Error 503: Service Unavailable', 'HTTP Error 503: Service Unavailable', 'HTTP Error 503: Service Unavailable', 'HTTP Error 503: Service Unavailable']
+[07:18:02] Hand-reg: 500 demand keywords to check (exact keyword in 3-80 extensions)
+[07:25:15] Hand-reg: checked 178 in 432s; 0 .com and 104 .si available; 0 .com unknown
+[07:25:15] Shortlist by source: {'GoDaddy': 320, 'DropCatch': 80}
+[07:25:15] Shortlist: 400 buy candidates (.com/.si <= $50; DropCatch <= $60), 0 .ai watch names (out of 2120992 unique domains). Took 1168s
