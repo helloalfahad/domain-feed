@@ -1,23 +1,23 @@
-Updated (UTC): 2026-12-26T06:58:13.894479+00:00
-[06:47:56] Dictionary words loaded: 63746
-[06:47:56] GoDaddy metadata.json ok, 12 json.zip names found
-[06:48:26] GoDaddy all_biddable_auctions.json.zip:all_biddable_auctions.json -> 898452 records
-[06:49:11] GoDaddy all_expiring_auctions.json.zip:all_expiring_auctions.json -> 1312134 records
-[06:49:27] GoDaddy all_listings_ending_today.json.zip:all_listings_ending_today.json -> 489873 records
-[06:49:30] GoDaddy auctions_ending_today.json.zip:auctions_ending_today.json -> 76191 records
-[06:49:34] GoDaddy auctions_ending_tomorrow.json.zip:auctions_ending_tomorrow.json -> 99176 records
-[06:49:47] GoDaddy closeout_listings.json.zip:closeout_listings.json -> 413682 records
-[06:49:47] GoDaddy record keys seen: ['domainName', 'link', 'auctionType', 'auctionEndTime', 'price', 'numberOfBids', 'domainAge', 'pageviews', 'valuation', 'isAdult', 'majesticTf', 'majesticCf', 'majesticBacklinks', 'majesticReferringDomains', 'exactMatchTlds', 'keywordRegistrations', 'developedTlds', 'semrushAs', 'semrushReferringDomains', 'semrushBacklinks', 'semrushIndexedPages', 'semrushTopReferringDomains', 'semrushSearchVolume', 'semrushCpc']
-[06:49:48] Dynadot CSV failed: HTTP Error 403: Forbidden
-[06:49:48] Namecheap: skipped (NAMECHEAP_MARKET_API_KEY secret not set)
-[06:49:48] DropCatch file Auction_Domains_AllAuctions_2026-12-25.csv, columns: ['Domain', 'TLD', 'Type', 'Auction End']
-[06:49:49] DropCatch auction: 29416 records
-[06:49:50] DropCatch file Dropping_Domains_All_2026-12-25.csv, columns: ['Domain', 'TLD', 'Type', 'Drop Date']
-[06:49:57] DropCatch backorder: 752292 records
-[06:49:57] Total records downloaded: 4071216
-[06:49:58] Keyword demand map: 1189707 keywords
-[06:50:08] Eligible before quotas: {'GoDaddy': 14899}
-[06:50:08] Dropped for reversed word order: 125
-[06:58:13] Archive history: 267/400 names checked in 485s
-[06:58:13] Shortlist by source: {'GoDaddy': 320, 'DropCatch': 80}
-[06:58:13] Shortlist: 400 buy candidates (.com/.si <= $50; DropCatch <= $60), 0 .ai watch names (out of 2092409 unique domains). Took 617s
+Updated (UTC): 2026-12-26T20:32:31.354197+00:00
+[20:21:45] Dictionary words loaded: 63746
+[20:21:45] GoDaddy metadata.json ok, 12 json.zip names found
+[20:22:20] GoDaddy all_biddable_auctions.json.zip:all_biddable_auctions.json -> 880395 records
+[20:23:14] GoDaddy all_expiring_auctions.json.zip:all_expiring_auctions.json -> 1323390 records
+[20:23:36] GoDaddy all_listings_ending_today.json.zip:all_listings_ending_today.json -> 542161 records
+[20:23:40] GoDaddy auctions_ending_today.json.zip:auctions_ending_today.json -> 99166 records
+[20:23:42] GoDaddy auctions_ending_tomorrow.json.zip:auctions_ending_tomorrow.json -> 49312 records
+[20:24:00] GoDaddy closeout_listings.json.zip:closeout_listings.json -> 442995 records
+[20:24:00] GoDaddy record keys seen: ['domainName', 'link', 'auctionType', 'auctionEndTime', 'price', 'numberOfBids', 'domainAge', 'pageviews', 'valuation', 'isAdult', 'majesticTf', 'majesticCf', 'majesticBacklinks', 'majesticReferringDomains', 'exactMatchTlds', 'keywordRegistrations', 'developedTlds', 'semrushAs', 'semrushReferringDomains', 'semrushBacklinks', 'semrushIndexedPages', 'semrushTopReferringDomains', 'semrushSearchVolume', 'semrushCpc']
+[20:24:00] Dynadot CSV failed: HTTP Error 403: Forbidden
+[20:24:00] Namecheap: skipped (NAMECHEAP_MARKET_API_KEY secret not set)
+[20:24:01] DropCatch file Auction_Domains_AllAuctions_2026-12-26.csv, columns: ['Domain', 'TLD', 'Type', 'Auction End']
+[20:24:02] DropCatch auction: 35833 records
+[20:24:03] DropCatch file Dropping_Domains_All_2026-12-26.csv, columns: ['Domain', 'TLD', 'Type', 'Drop Date']
+[20:24:10] DropCatch backorder: 736347 records
+[20:24:10] Total records downloaded: 4109599
+[20:24:12] Keyword demand map: 1193458 keywords
+[20:24:24] Eligible before quotas: {'GoDaddy': 15107}
+[20:24:24] Dropped for reversed word order: 121
+[20:32:31] Archive history: 267/400 names checked in 487s
+[20:32:31] Shortlist by source: {'GoDaddy': 320, 'DropCatch': 80}
+[20:32:31] Shortlist: 400 buy candidates (.com/.si <= $50; DropCatch <= $60), 0 .ai watch names (out of 2094097 unique domains). Took 646s
