@@ -1,42 +1,42 @@
 domain,words,signal_score,source,type,price_usd,bids,ends,tld_count,search_volume,age_years,ref_domains,archive_snapshots,archive_first_year,archive_last_year
-triglycerides.com,triglycerides,117.1,GoDaddy,Bid,11.0,3,2027-01-04T20:17:00Z,57,201000,26,1688,26,1999,2024
+triglycerides.com,triglycerides,117.1,GoDaddy,Bid,11.0,3,2027-01-04T20:17:00Z,57,201000,26,1688,error,,
 harborfest.com,harbor+fest,94.9,GoDaddy,Bid,1.0,0,2026-12-29T17:44:00Z,56,1300,29,2155,22,2000,2021
 itspink.com,its+pink,93.4,GoDaddy,Bid,1.0,0,2026-12-28T20:53:00Z,42,880,22,1940,20,2000,2019
-claimsconnect.com,claims+connect,92.9,GoDaddy,Bid,1.0,1,2027-01-02T18:28:00Z,38,720,21,2291,error,,
+claimsconnect.com,claims+connect,92.9,GoDaddy,Bid,1.0,1,2027-01-02T18:28:00Z,38,720,21,2291,4,2011,2014
 footlook.com,foot+look,91.0,GoDaddy,Bid,11.0,3,2026-12-29T21:05:00Z,29,390,21,2626,25,2001,2025
 northminster.com,north+minster,90.4,GoDaddy,Bid,1.0,1,2027-01-05T20:15:00Z,66,390,28,1635,26,2001,2026
-southmore.com,south+more,89.6,GoDaddy,Bid,1.0,0,2027-01-01T19:14:00Z,50,1000,16,328,error,,
-stitchfit.com,stitch+fit,89.3,GoDaddy,Bid,1.0,0,2027-01-05T21:08:00Z,30,390,17,2336,0,,
-whiskerwood.com,whisker+wood,88.7,GoDaddy,Bid,1.0,0,2027-01-01T16:04:00Z,26,3600,2,1207,error,,
+southmore.com,south+more,89.6,GoDaddy,Bid,1.0,0,2027-01-01T19:14:00Z,50,1000,16,328,10,2014,2023
+stitchfit.com,stitch+fit,89.3,GoDaddy,Bid,1.0,0,2027-01-05T21:08:00Z,30,390,17,2336,16,2011,2026
+whiskerwood.com,whisker+wood,88.7,GoDaddy,Bid,1.0,0,2027-01-01T16:04:00Z,26,3600,2,1207,15,2011,2025
 bigins.com,big+ins,88.6,GoDaddy,Bid,1.0,1,2026-12-27T20:32:00Z,257,210,28,2094,error,,
-riverwork.com,river+work,88.6,GoDaddy,Bid,1.0,0,2027-01-05T20:09:00Z,271,210,23,2221,error,,
-kentime.com,ken+time,88.1,GoDaddy,BuyNow,5.0,0,2026-12-27T19:21:00Z,185,2900,2,1309,0,,
-personale.com,person+ale,87.2,GoDaddy,Bid,6.0,2,2027-01-04T19:19:00Z,3990,1000,6,2554,0,,
-easycoins.com,easy+coins,87.2,GoDaddy,Bid,25.0,5,2027-01-01T16:10:00Z,30,140,23,2198,0,,
-renumbers.com,renumbers,86.4,GoDaddy,Bid,1.0,1,2027-01-01T21:18:00Z,95,40,17,2179,0,,
-cruiseair.com,cruise+air,85.9,GoDaddy,Bid,11.0,4,2027-01-04T20:56:00Z,25,90,31,2498,error,,
-outstage.com,out+stage,85.1,GoDaddy,Bid,6.0,2,2026-12-30T20:06:00Z,34,70,20,2660,0,,
-alemars.com,ale+mars,84.9,GoDaddy,Bid,1.0,0,2027-01-03T17:33:00Z,103,70,27,2376,0,,
+riverwork.com,river+work,88.6,GoDaddy,Bid,1.0,0,2027-01-05T20:09:00Z,271,210,23,2221,23,2004,2026
+kentime.com,ken+time,88.1,GoDaddy,BuyNow,5.0,0,2026-12-27T19:21:00Z,185,2900,2,1309,22,2003,2024
+personale.com,person+ale,87.2,GoDaddy,Bid,6.0,2,2027-01-04T19:19:00Z,3990,1000,6,2554,6,2021,2026
+easycoins.com,easy+coins,87.2,GoDaddy,Bid,25.0,5,2027-01-01T16:10:00Z,30,140,23,2198,24,2003,2026
+renumbers.com,renumbers,86.4,GoDaddy,Bid,1.0,1,2027-01-01T21:18:00Z,95,40,17,2179,25,2001,2025
+cruiseair.com,cruise+air,85.9,GoDaddy,Bid,11.0,4,2027-01-04T20:56:00Z,25,90,31,2498,24,1996,2019
+outstage.com,out+stage,85.1,GoDaddy,Bid,6.0,2,2026-12-30T20:06:00Z,34,70,20,2660,7,2008,2014
+alemars.com,ale+mars,84.9,GoDaddy,Bid,1.0,0,2027-01-03T17:33:00Z,103,70,27,2376,9,2003,2011
 stathero.com,stat+hero,84.0,GoDaddy,Bid,1.0,1,2027-01-03T18:44:00Z,45,90,17,1920,error,,
-qualog.com,qua+log,83.9,GoDaddy,Bid,1.0,0,2026-12-27T17:14:00Z,447,110,29,316,error,,
-alldice.com,all+dice,83.8,GoDaddy,Bid,1.0,0,2027-01-05T21:09:00Z,27,50,25,2316,0,,
-centerflow.com,center+flow,83.8,GoDaddy,Bid,30.0,5,2027-01-04T20:23:00Z,54,50,21,2410,0,,
-dentalair.com,dental+air,83.7,GoDaddy,Bid,1.0,0,2027-01-04T20:11:00Z,81,50,23,2300,0,1998,
-tinsing.com,tin+sing,83.4,GoDaddy,Bid,1.0,0,2027-01-03T19:33:00Z,249,50,27,1711,error,,
-eatfilm.com,eat+film,83.3,GoDaddy,Bid,1.0,0,2027-01-01T19:15:00Z,206,140,12,2335,0,,
-govcons.com,gov+cons,83.2,GoDaddy,Bid,1.0,1,2027-01-03T17:35:00Z,256,110,15,1272,,,
-artmiss.com,art+miss,83.2,GoDaddy,Bid,1.0,0,2027-01-03T18:53:00Z,214,90,20,311,,,
-voidant.com,void+ant,82.9,GoDaddy,Bid,1.0,0,2027-01-03T20:24:00Z,122,50,18,2595,,,
-goodmile.com,good+mile,82.8,GoDaddy,Bid,21.0,5,2026-12-28T17:09:00Z,32,40,23,2068,,,
-elevatedagent.com,elevated+agent,82.6,GoDaddy,Bid,1.0,1,2026-12-27T16:36:00Z,31,110,12,2572,,,
-starlands.com,star+lands,82.6,GoDaddy,Bid,1.0,0,2027-01-05T19:13:00Z,345,40,25,1676,,,
-rangesports.com,range+sports,82.1,GoDaddy,Bid,1.0,1,2027-01-02T18:52:00Z,79,40,19,1710,,,
-heargear.com,hear+gear,82.0,GoDaddy,Bid,6.0,3,2026-12-31T16:22:00Z,23,90,25,2668,,,
-inkoffice.com,ink+office,81.9,GoDaddy,Bid,1.0,0,2027-01-05T18:04:00Z,171,30,23,2180,,,
-weemas.com,wee+mas,81.4,GoDaddy,Bid,1.0,0,2026-12-31T17:46:00Z,40,70,13,2277,,,
-shootag.com,shoo+tag,81.4,GoDaddy,Bid,1.0,0,2027-01-05T21:12:00Z,61,40,18,1505,,,
-walkmin.com,walk+min,81.1,GoDaddy,Bid,1.0,0,2026-12-29T18:20:00Z,118,390,2,1347,,,
-hallowscream.com,hallow+scream,81.1,GoDaddy,Bid,1.0,0,2027-01-04T17:47:00Z,17,2900,24,1345,,,
+qualog.com,qua+log,83.9,GoDaddy,Bid,1.0,0,2026-12-27T17:14:00Z,447,110,29,316,0,,
+alldice.com,all+dice,83.8,GoDaddy,Bid,1.0,0,2027-01-05T21:09:00Z,27,50,25,2316,23,2003,2025
+centerflow.com,center+flow,83.8,GoDaddy,Bid,30.0,5,2027-01-04T20:23:00Z,54,50,21,2410,22,2004,2025
+dentalair.com,dental+air,83.7,GoDaddy,Bid,1.0,0,2027-01-04T20:11:00Z,81,50,23,2300,29,1998,2026
+tinsing.com,tin+sing,83.4,GoDaddy,Bid,1.0,0,2027-01-03T19:33:00Z,249,50,27,1711,0,2001,
+eatfilm.com,eat+film,83.3,GoDaddy,Bid,1.0,0,2027-01-01T19:15:00Z,206,140,12,2335,1,2018,2018
+govcons.com,gov+cons,83.2,GoDaddy,Bid,1.0,1,2027-01-03T17:35:00Z,256,110,15,1272,23,2004,2026
+artmiss.com,art+miss,83.2,GoDaddy,Bid,1.0,0,2027-01-03T18:53:00Z,214,90,20,311,15,2011,2025
+voidant.com,void+ant,82.9,GoDaddy,Bid,1.0,0,2027-01-03T20:24:00Z,122,50,18,2595,11,2009,2019
+goodmile.com,good+mile,82.8,GoDaddy,Bid,21.0,5,2026-12-28T17:09:00Z,32,40,23,2068,10,2011,2020
+elevatedagent.com,elevated+agent,82.6,GoDaddy,Bid,1.0,1,2026-12-27T16:36:00Z,31,110,12,2572,13,2013,2025
+starlands.com,star+lands,82.6,GoDaddy,Bid,1.0,0,2027-01-05T19:13:00Z,345,40,25,1676,0,,
+rangesports.com,range+sports,82.1,GoDaddy,Bid,1.0,1,2027-01-02T18:52:00Z,79,40,19,1710,26,2001,2026
+heargear.com,hear+gear,82.0,GoDaddy,Bid,6.0,3,2026-12-31T16:22:00Z,23,90,25,2668,24,1999,2022
+inkoffice.com,ink+office,81.9,GoDaddy,Bid,1.0,0,2027-01-05T18:04:00Z,171,30,23,2180,0,2000,
+weemas.com,wee+mas,81.4,GoDaddy,Bid,1.0,0,2026-12-31T17:46:00Z,40,70,13,2277,13,2014,2026
+shootag.com,shoo+tag,81.4,GoDaddy,Bid,1.0,0,2027-01-05T21:12:00Z,61,40,18,1505,18,2009,2026
+walkmin.com,walk+min,81.1,GoDaddy,Bid,1.0,0,2026-12-29T18:20:00Z,118,390,2,1347,5,2021,2025
+hallowscream.com,hallow+scream,81.1,GoDaddy,Bid,1.0,0,2027-01-04T17:47:00Z,17,2900,24,1345,27,2000,2026
 eventdate.com,event+date,80.9,GoDaddy,Bid,1.0,1,2027-01-04T20:25:00Z,38,20,23,2793,,,
 disintermedia.com,disinter+media,80.9,GoDaddy,Bid,1.0,0,2027-01-05T16:01:00Z,54,20,22,2691,,,
 richdon.com,rich+don,80.7,GoDaddy,Bid,1.0,0,2026-12-29T17:47:00Z,39,20,21,2328,,,
@@ -320,46 +320,51 @@ modelide.com,mod+elide,66.7,GoDaddy,BuyNow,30.0,0,2026-12-27T20:32:00Z,28,0,14,1
 hertechnologies.com,her+technologies,66.6,GoDaddy,Bid,1.0,0,2026-12-27T19:26:00Z,168,0,13,2298,,,
 oystertours.com,oyster+tours,66.6,GoDaddy,Bid,1.0,0,2026-12-27T20:39:00Z,92,0,14,1645,,,
 jobstest.com,jobs+test,93.5,DropCatch,PrivateSeller (price on site),,,2026-12-30,27,0,0,0,0,,
-gaingift.com,gain+gift,90.6,DropCatch,PreRelease (price on site),,,2027-01-01,33,0,0,0,10,2002,2011
+rosecounty.com,rose+county,92.1,DropCatch,PrivateSeller (price on site),,,2026-12-30,38,0,0,0,0,,
+gaingift.com,gain+gift,90.6,DropCatch,PreRelease (price on site),,,2027-01-01,33,0,0,0,0,2002,
 glowhouse.com,glow+house,89.3,DropCatch,Dropped (price on site),,,2026-12-28,141,0,0,0,25,2002,2026
 fanfilter.com,fan+filter,88.3,DropCatch,PreRelease (price on site),,,2027-01-01,31,0,0,0,15,2011,2025
 smarteconomic.com,smart+economic,82.8,DropCatch,PreRelease (price on site),,,2026-12-30,21,0,0,0,0,,
-gymlearn.com,gym+learn,68.6,DropCatch,PrivateSeller (price on site),,,2026-12-28,14,0,0,0,0,,
-mastercorner.com,master+corner,63.8,DropCatch,PrivateSeller (price on site),,,2026-12-29,12,0,0,0,error,,
-crazysub.com,crazy+sub,61.3,DropCatch,PrivateSeller (price on site),,,2026-12-29,10,0,0,0,error,,
-bitsrent.com,bits+rent,60.4,DropCatch,PrivateSeller (price on site),,,2026-12-28,12,0,0,0,0,,
-tokencrow.com,token+crow,58.4,DropCatch,PreRelease (price on site),,,2026-12-30,14,0,0,0,error,,
-likeloyalty.com,like+loyalty,56.1,DropCatch,PreRelease (price on site),,,2027-01-01,8,0,0,0,0,,
-foodfake.com,food+fake,50.9,DropCatch,PreRelease (price on site),,,2026-12-28,4,0,0,0,0,,
-salefile.com,sale+file,49.3,DropCatch,PreRelease (price on site),,,2026-12-31,4,0,0,0,0,,
+gymlearn.com,gym+learn,68.6,DropCatch,PrivateSeller (price on site),,,2026-12-28,14,0,0,0,5,2021,2025
+mastercorner.com,master+corner,63.8,DropCatch,PrivateSeller (price on site),,,2026-12-29,12,0,0,0,8,2012,2019
+omegadance.com,omega+dance,61.5,DropCatch,PrivateSeller (price on site),,,2026-12-30,13,0,0,0,8,2000,2007
+crazysub.com,crazy+sub,61.3,DropCatch,PrivateSeller (price on site),,,2026-12-29,10,0,0,0,0,,
+bitsrent.com,bits+rent,60.4,DropCatch,PrivateSeller (price on site),,,2026-12-28,12,0,0,0,6,2021,2026
+tokencrow.com,token+crow,58.4,DropCatch,PreRelease (price on site),,,2026-12-30,14,0,0,0,0,,
+likeloyalty.com,like+loyalty,56.1,DropCatch,PreRelease (price on site),,,2027-01-01,8,0,0,0,1,2013,2013
+uniquebracelet.com,unique+bracelet,55.0,DropCatch,PrivateSeller (price on site),,,2026-12-30,11,0,0,0,18,2007,2024
+huntercash.com,hunter+cash,54.4,DropCatch,PrivateSeller (price on site),,,2026-12-30,8,0,0,0,13,2006,2018
+diamondshower.com,diamond+shower,53.7,DropCatch,PrivateSeller (price on site),,,2026-12-30,9,0,0,0,1,2009,2009
+foodfake.com,food+fake,50.9,DropCatch,PreRelease (price on site),,,2026-12-28,4,0,0,0,16,2004,2019
+salefile.com,sale+file,49.3,DropCatch,PreRelease (price on site),,,2026-12-31,4,0,0,0,3,2011,2013
 kidvalue.com,kid+value,49.3,DropCatch,PrivateSeller (price on site),,,2026-12-31,3,0,0,0,error,,
-overseasfly.com,overseas+fly,48.9,DropCatch,PrivateSeller (price on site),,,2026-12-30,6,0,0,0,error,,
-manarea.com,man+area,47.7,DropCatch,PrivateSeller (price on site),,,2026-12-29,0,0,0,0,0,,
-pointdays.com,point+days,47.3,DropCatch,PrivateSeller (price on site),,,2026-12-29,0,0,0,0,error,,
-sendmycode.com,send+my+code,47.0,DropCatch,PreRelease (price on site),,,2026-12-30,2,0,0,0,error,,
-manstay.com,man+stay,47.0,DropCatch,PreRelease (price on site),,,2026-12-31,0,0,0,0,0,,
+overseasfly.com,overseas+fly,48.9,DropCatch,PrivateSeller (price on site),,,2026-12-30,6,0,0,0,1,2024,2024
+cuisinenetwork.com,cuisine+network,48.9,DropCatch,PrivateSeller (price on site),,,2026-12-30,7,0,0,0,0,2003,
+manarea.com,man+area,47.7,DropCatch,PrivateSeller (price on site),,,2026-12-29,0,0,0,0,8,2004,2011
+morningmystery.com,morning+mystery,47.7,DropCatch,PrivateSeller (price on site),,,2026-12-30,4,0,0,0,22,2004,2025
+pointdays.com,point+days,47.3,DropCatch,PrivateSeller (price on site),,,2026-12-29,0,0,0,0,1,2013,2013
+menseason.com,men+season,47.2,DropCatch,PrivateSeller (price on site),,,2026-12-30,0,0,0,0,1,2018,2018
+sendmycode.com,send+my+code,47.0,DropCatch,PreRelease (price on site),,,2026-12-30,2,0,0,0,5,2021,2025
+manstay.com,man+stay,47.0,DropCatch,PreRelease (price on site),,,2026-12-31,0,0,0,0,9,2008,2016
 indextoy.com,index+toy,47.0,DropCatch,Dropped (price on site),,,2026-12-31,5,0,0,0,0,,
-basedstory.com,based+story,46.8,DropCatch,PreRelease (price on site),,,2027-01-01,0,0,0,0,0,,
-mindwomen.com,mind+women,46.8,DropCatch,PrivateSeller (price on site),,,2026-12-28,0,0,0,0,0,,
-instantlives.com,instant+lives,46.8,DropCatch,PrivateSeller (price on site),,,2026-12-29,4,0,0,0,error,,
-coursename.com,course+name,46.7,DropCatch,PrivateSeller (price on site),,,2027-01-04,0,0,0,0,0,,
-gamesnplay.com,games+n+play,46.7,DropCatch,Dropped (price on site),,,2026-12-30,0,0,0,0,,,
-likesupport.com,like+support,46.7,DropCatch,PreRelease (price on site),,,2027-01-05,0,0,0,0,,,
-playinmusic.com,play+in+music,46.7,DropCatch,Dropped (price on site),,,2026-12-31,0,0,0,0,,,
-cutfull.com,cut+full,46.6,DropCatch,PreRelease (price on site),,,2026-12-31,0,0,0,0,,,
-soonopen.com,soon+open,46.6,DropCatch,PrivateSeller (price on site),,,2026-12-28,0,0,0,0,,,
-pastmoney.com,past+money,46.6,DropCatch,PrivateSeller (price on site),,,2026-12-28,0,0,0,0,,,
-raintour.com,rain+tour,91.1,DropCatch,DropCatch backorder $59 (pending delete),59,,2026-12-28,938,0,0,0,,,
-wallgift.com,wall+gift,89.7,DropCatch,DropCatch backorder $59 (pending delete),59,,2026-12-29,24,0,0,0,,,
-oralfund.com,oral+fund,88.0,DropCatch,DropCatch backorder $59 (pending delete),59,,2026-12-28,57,0,0,0,,,
-diamondroll.com,diamond+roll,87.6,DropCatch,DropCatch backorder $59 (pending delete),59,,2026-12-30,31,0,0,0,,,
-addgirls.com,add+girls,73.9,DropCatch,DropCatch backorder $59 (pending delete),59,,2026-12-31,15,0,0,0,,,
+mancourse.com,man+course,47.0,DropCatch,PrivateSeller (price on site),,,2026-12-30,0,0,0,0,2,2010,2011
+helpyoung.com,help+young,46.9,DropCatch,PrivateSeller (price on site),,,2026-12-30,0,0,0,0,4,2015,2018
+johnpick.com,john+pick,94.9,DropCatch,DropCatch backorder $59 (pending delete),59,,2027-01-01,50,0,0,0,16,2010,2025
+formsale.com,form+sale,94.1,DropCatch,DropCatch backorder $59 (pending delete),59,,2027-01-01,101,0,0,0,12,2004,2015
+raintour.com,rain+tour,91.1,DropCatch,DropCatch backorder $59 (pending delete),59,,2026-12-28,938,0,0,0,error,,
+wallgift.com,wall+gift,89.7,DropCatch,DropCatch backorder $59 (pending delete),59,,2026-12-29,24,0,0,0,1,2004,2004
+oralfund.com,oral+fund,88.0,DropCatch,DropCatch backorder $59 (pending delete),59,,2026-12-28,57,0,0,0,0,,
+diamondroll.com,diamond+roll,87.6,DropCatch,DropCatch backorder $59 (pending delete),59,,2026-12-30,31,0,0,0,0,,
+sansore.com,sans+ore,81.3,DropCatch,DropCatch backorder $59 (pending delete),59,,2027-01-01,41,0,0,0,1,2021,2021
+addgirls.com,add+girls,73.9,DropCatch,DropCatch backorder $59 (pending delete),59,,2026-12-31,15,0,0,0,11,2003,2013
 moonaccount.com,moon+account,69.2,DropCatch,DropCatch backorder $59 (pending delete),59,,2026-12-28,14,0,0,0,,,
 nonenetwork.com,none+network,65.5,DropCatch,DropCatch backorder $59 (pending delete),59,,2026-12-28,12,0,0,0,,,
 streetmeme.com,street+meme,64.0,DropCatch,DropCatch backorder $59 (pending delete),59,,2026-12-29,13,0,0,0,,,
+hutwood.com,hut+wood,62.0,DropCatch,DropCatch backorder $59 (pending delete),59,,2027-01-01,13,0,0,0,,,
 poolfile.com,pool+file,57.7,DropCatch,DropCatch backorder $59 (pending delete),59,,2026-12-28,9,0,0,0,,,
 guardsim.com,guard+sim,57.3,DropCatch,DropCatch backorder $59 (pending delete),59,,2026-12-30,11,0,0,0,,,
 goodcube.com,good+cube,57.2,DropCatch,DropCatch backorder $59 (pending delete),59,,2026-12-30,9,0,0,0,,,
+throughblock.com,through+block,55.3,DropCatch,DropCatch backorder $59 (pending delete),59,,2027-01-01,6,0,0,0,,,
 systemhang.com,system+hang,54.5,DropCatch,DropCatch backorder $59 (pending delete),59,,2026-12-28,6,0,0,0,,,
 yogahunt.com,yoga+hunt,52.1,DropCatch,DropCatch backorder $59 (pending delete),59,,2026-12-28,8,0,0,0,,,
 mixjoint.com,mix+joint,51.7,DropCatch,DropCatch backorder $59 (pending delete),59,,2026-12-31,6,0,0,0,,,
@@ -376,26 +381,21 @@ spamplan.com,spam+plan,47.3,DropCatch,DropCatch backorder $59 (pending delete),5
 afterbest.com,after+best,47.3,DropCatch,DropCatch backorder $59 (pending delete),59,,2026-12-30,0,0,0,0,,,
 bulkcore.com,bulk+core,47.2,DropCatch,DropCatch backorder $59 (pending delete),59,,2026-12-28,5,0,0,0,,,
 ideascash.com,ideas+cash,47.1,DropCatch,DropCatch backorder $59 (pending delete),59,,2026-12-31,3,0,0,0,,,
+newmypay.com,new+my+pay,47.1,DropCatch,DropCatch backorder $59 (pending delete),59,,2027-01-01,0,0,0,0,,,
 feelgirl.com,feel+girl,47.0,DropCatch,DropCatch backorder $59 (pending delete),59,,2026-12-28,0,0,0,0,,,
 maybelive.com,maybe+live,47.0,DropCatch,DropCatch backorder $59 (pending delete),59,,2026-12-29,0,0,0,0,,,
 redonce.com,red+once,47.0,DropCatch,DropCatch backorder $59 (pending delete),59,,2026-12-30,0,0,0,0,,,
 hardtohelp.com,hard+to+help,47.0,DropCatch,DropCatch backorder $59 (pending delete),59,,2026-12-31,0,0,0,0,,,
 caremylife.com,care+my+life,47.0,DropCatch,DropCatch backorder $59 (pending delete),59,,2026-12-31,0,0,0,0,,,
+newtomusic.com,new+to+music,47.0,DropCatch,DropCatch backorder $59 (pending delete),59,,2027-01-01,0,0,0,0,,,
+autonomousrent.com,autonomous+rent,46.9,DropCatch,DropCatch backorder $59 (pending delete),59,,2027-01-01,7,0,0,0,,,
 playcourt.com,play+court,46.8,DropCatch,DropCatch backorder $59 (pending delete),59,,2026-12-29,0,0,0,0,,,
 wordtry.com,word+try,46.7,DropCatch,DropCatch backorder $59 (pending delete),59,,2026-12-30,0,0,0,0,,,
 niceyears.com,nice+years,46.7,DropCatch,DropCatch backorder $59 (pending delete),59,,2026-12-31,0,0,0,0,,,
+beforestart.com,before+start,46.7,DropCatch,DropCatch backorder $59 (pending delete),59,,2027-01-01,0,0,0,0,,,
+greatonteam.com,great+on+team,46.7,DropCatch,DropCatch backorder $59 (pending delete),59,,2027-01-01,0,0,0,0,,,
 moneyonpay.com,money+on+pay,46.5,DropCatch,DropCatch backorder $59 (pending delete),59,,2026-12-28,0,0,0,0,,,
+newsdeath.com,news+death,46.5,DropCatch,DropCatch backorder $59 (pending delete),59,,2027-01-01,0,0,0,0,,,
+lovetostory.com,love+to+story,46.5,DropCatch,DropCatch backorder $59 (pending delete),59,,2027-01-01,0,0,0,0,,,
 agepeople.com,age+people,46.4,DropCatch,DropCatch backorder $59 (pending delete),59,,2026-12-28,0,0,0,0,,,
 houseofafter.com,house+of+after,46.4,DropCatch,DropCatch backorder $59 (pending delete),59,,2026-12-28,0,0,0,0,,,
-stopthemoney.com,stop+the+money,46.4,DropCatch,DropCatch backorder $59 (pending delete),59,,2026-12-29,0,0,0,0,,,
-filmbad.com,film+bad,46.4,DropCatch,DropCatch backorder $59 (pending delete),59,,2026-12-29,0,0,0,0,,,
-enoughsystem.com,enough+system,46.4,DropCatch,DropCatch backorder $59 (pending delete),59,,2026-12-30,0,0,0,0,,,
-sureshort.com,sure+short,46.4,DropCatch,DropCatch backorder $59 (pending delete),59,,2026-12-31,0,0,0,0,,,
-hitnbuy.com,hit+n+buy,46.4,DropCatch,DropCatch backorder $59 (pending delete),59,,2026-12-31,0,0,0,0,,,
-ideatohome.com,idea+to+home,46.3,DropCatch,DropCatch backorder $59 (pending delete),59,,2026-12-28,0,0,0,0,,,
-callmajor.com,call+major,46.3,DropCatch,DropCatch backorder $59 (pending delete),59,,2026-12-30,0,0,0,0,,,
-likethemind.com,like+the+mind,46.2,DropCatch,DropCatch backorder $59 (pending delete),59,,2026-12-28,0,0,0,0,,,
-oncedate.com,once+date,46.2,DropCatch,DropCatch backorder $59 (pending delete),59,,2026-12-28,0,0,0,0,,,
-givennice.com,given+nice,46.2,DropCatch,DropCatch backorder $59 (pending delete),59,,2026-12-29,0,0,0,0,,,
-daystowait.com,days+to+wait,46.2,DropCatch,DropCatch backorder $59 (pending delete),59,,2026-12-30,0,0,0,0,,,
-roomforcare.com,room+for+care,46.2,DropCatch,DropCatch backorder $59 (pending delete),59,,2026-12-31,0,0,0,0,,,
