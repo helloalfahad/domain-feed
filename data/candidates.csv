@@ -4,7 +4,7 @@ riplit.com,rip+lit,91.6,GoDaddy,Bid,21.0,5,2027-01-08T19:15:00Z,78,2400,9,2291,8
 gametie.com,game+tie,90.1,GoDaddy,Bid,1.0,0,2027-01-06T18:30:00Z,32,480,18,1615,17,2008,2024
 taletell.com,tale+tell,90.1,GoDaddy,Bid,1.0,0,2027-01-07T20:31:00Z,82,320,21,2239,17,2009,2025
 southmore.com,south+more,89.6,GoDaddy,Bid,1.0,0,2027-01-01T19:14:00Z,50,1000,16,328,10,2014,2023
-whiskerwood.com,whisker+wood,88.7,GoDaddy,Bid,1.0,0,2027-01-01T16:04:00Z,26,3600,2,1207,15,2011,2025
+whiskerwood.com,whisker+wood,88.7,GoDaddy,Bid,1.0,0,2027-01-01T16:04:00Z,26,3600,2,1207,0,,
 riverwork.com,river+work,88.6,GoDaddy,Bid,45.0,3,2027-01-05T20:09:00Z,271,210,23,2221,23,2004,2026
 citycove.com,city+cove,88.0,GoDaddy,Bid,1.0,0,2027-01-05T20:19:00Z,63,390,14,2594,26,2000,2025
 pixelchamp.com,pixel+champ,86.6,GoDaddy,Bid,1.0,0,2027-01-06T21:06:00Z,51,320,13,2292,20,2006,2025
@@ -14,14 +14,14 @@ innerbanks.com,inner+banks,85.3,GoDaddy,Bid,1.0,1,2027-01-08T19:15:00Z,125,170,2
 alemars.com,ale+mars,84.9,GoDaddy,Bid,1.0,0,2027-01-03T17:33:00Z,103,70,27,2376,9,2003,2011
 underbares.com,under+bares,84.4,GoDaddy,Bid,1.0,0,2027-01-08T16:29:00Z,75,320,10,1317,5,2018,2022
 stathero.com,stat+hero,84.0,GoDaddy,Bid,1.0,1,2027-01-03T18:44:00Z,45,90,17,1920,13,2011,2023
-dentalair.com,dental+air,83.7,GoDaddy,Bid,1.0,0,2027-01-04T20:11:00Z,81,50,23,2300,29,1998,2026
+dentalair.com,dental+air,83.7,GoDaddy,Bid,1.0,0,2027-01-04T20:11:00Z,81,50,23,2300,0,,
 eatfilm.com,eat+film,83.3,GoDaddy,Bid,1.0,0,2027-01-01T19:15:00Z,206,140,12,2335,1,2018,2018
 govcons.com,gov+cons,83.2,GoDaddy,Bid,1.0,1,2027-01-03T17:35:00Z,256,110,15,1272,error,,
 artmiss.com,art+miss,83.2,GoDaddy,Bid,1.0,1,2027-01-03T18:53:00Z,214,90,20,311,15,2011,2025
 southrun.com,south+run,83.2,GoDaddy,Bid,1.0,0,2027-01-05T20:59:00Z,33,90,28,317,1,2009,2009
 voidant.com,void+ant,82.9,GoDaddy,Bid,1.0,0,2027-01-03T20:24:00Z,122,50,18,2595,11,2009,2019
 housegolf.com,house+golf,82.3,GoDaddy,Bid,1.0,1,2027-01-08T19:19:00Z,248,20,25,7973,22,2004,2025
-rangesports.com,range+sports,82.1,GoDaddy,Bid,1.0,1,2027-01-02T18:52:00Z,79,40,19,1710,26,2001,2026
+rangesports.com,range+sports,82.1,GoDaddy,Bid,1.0,1,2027-01-02T18:52:00Z,79,40,19,1710,0,,
 inkoffice.com,ink+office,81.9,GoDaddy,Bid,1.0,0,2027-01-05T18:04:00Z,171,30,23,2180,20,2000,2019
 refled.com,ref+led,81.5,GoDaddy,Bid,1.0,0,2027-01-07T16:02:00Z,57,390,1,2671,15,2011,2025
 weemas.com,wee+mas,81.4,GoDaddy,Bid,1.0,0,2026-12-31T17:46:00Z,40,70,13,2277,13,2014,2026
@@ -41,11 +41,11 @@ lathie.com,lat+hie,80.5,GoDaddy,Bid,1.0,0,2027-01-06T16:53:00Z,216,20,26,2051,25
 seavest.com,sea+vest,80.3,GoDaddy,Bid,1.0,0,2027-01-03T16:05:00Z,79,20,26,1677,28,1996,2023
 hillroom.com,hill+room,80.3,GoDaddy,BuyNow,5.0,0,2026-12-31T21:16:00Z,69,170,5,2047,0,,
 gashat.com,gas+hat,80.3,GoDaddy,BuyNow,11.0,0,2026-12-31T16:19:00Z,39,140,6,2277,9,2010,2018
-quazoo.com,qua+zoo,80.2,GoDaddy,Bid,1.0,0,2027-01-08T20:54:00Z,140,20,21,1670,0,2011,
+quazoo.com,qua+zoo,80.2,GoDaddy,Bid,1.0,0,2027-01-08T20:54:00Z,140,20,21,1670,16,2011,2026
 ginlet.com,gin+let,80.1,GoDaddy,Bid,1.0,0,2027-01-01T17:35:00Z,31,170,4,2531,8,2018,2025
 pathseekers.com,path+seekers,79.9,GoDaddy,Bid,6.0,2,2027-01-04T17:05:00Z,47,20,23,1313,15,2003,2017
 canill.com,can+ill,79.3,GoDaddy,Bid,1.0,0,2027-01-04T17:25:00Z,399,50,11,2468,12,2015,2026
-gentub.com,gen+tub,79.2,GoDaddy,Bid,1.0,0,2027-01-03T20:09:00Z,76,170,4,1332,8,2018,2025
+gentub.com,gen+tub,79.2,GoDaddy,Bid,1.0,0,2027-01-03T20:09:00Z,76,170,4,1332,0,,
 fixfind.com,fix+find,79.2,GoDaddy,Bid,1.0,0,2027-01-06T18:49:00Z,66,20,17,2430,23,2003,2025
 jaymet.com,jay+met,78.9,GoDaddy,BuyNow,30.0,0,2026-12-31T20:40:00Z,72,20,17,1937,1,2024,2024
 mysans.com,my+sans,78.8,GoDaddy,Bid,1.0,0,2027-01-02T17:28:00Z,65,70,8,2138,10,2005,2014
@@ -62,7 +62,7 @@ itsbuzz.com,its+buzz,78.2,GoDaddy,Bid,1.0,1,2026-12-31T17:16:00Z,30,170,2,1315,1
 sisnails.com,sis+nails,78.2,GoDaddy,Bid,1.0,0,2027-01-01T18:15:00Z,112,40,12,1267,11,2015,2025
 happygee.com,happy+gee,78.2,GoDaddy,Bid,1.0,0,2027-01-05T16:27:00Z,42,50,9,2295,18,2009,2026
 pearcat.com,pear+cat,78.1,GoDaddy,Bid,1.0,0,2027-01-03T16:32:00Z,38,30,12,2373,0,,
-purrplay.com,purr+play,78.0,GoDaddy,Bid,1.0,1,2026-12-31T16:59:00Z,32,50,10,1280,18,2007,2024
+purrplay.com,purr+play,78.0,GoDaddy,Bid,1.0,1,2026-12-31T16:59:00Z,32,50,10,1280,0,2007,
 simpleboot.com,simple+boot,78.0,GoDaddy,Bid,1.0,0,2027-01-06T17:27:00Z,27,20,21,306,17,2010,2026
 tacopan.com,taco+pan,78.0,GoDaddy,Bid,1.0,0,2027-01-08T16:30:00Z,25,10,22,1670,16,2006,2021
 perscore.com,per+score,78.0,GoDaddy,Bid,1.0,0,2027-01-08T17:37:00Z,269,50,9,1912,14,2012,2025
@@ -85,25 +85,25 @@ missbody.com,miss+body,76.0,GoDaddy,Bid,1.0,1,2027-01-06T21:27:00Z,19,210,24,135
 everhemp.com,ever+hemp,75.9,GoDaddy,Bid,1.0,0,2027-01-05T18:03:00Z,42,20,11,1811,8,2018,2025
 aceliner.com,ace+liner,75.9,GoDaddy,Bid,1.0,0,2027-01-06T16:12:00Z,70,20,11,1912,11,2015,2025
 backchamp.com,back+champ,75.7,GoDaddy,BuyNow,5.0,0,2026-12-31T20:31:00Z,33,20,10,2419,10,2006,2015
-everyball.com,every+ball,75.6,GoDaddy,Bid,1.0,0,2027-01-03T17:46:00Z,30,20,15,309,21,2001,2021
+everyball.com,every+ball,75.6,GoDaddy,Bid,1.0,0,2027-01-03T17:46:00Z,30,20,15,309,0,,
 voicesofhope.com,voices+of+hope,75.6,GoDaddy,Bid,1.0,0,2027-01-05T16:35:00Z,62,10,23,260,16,2001,2016
 victorman.com,victor+man,75.6,GoDaddy,Bid,1.0,0,2027-01-08T19:39:00Z,152,10,15,1868,15,2012,2026
 patrent.com,pat+rent,75.4,GoDaddy,Bid,1.0,0,2026-12-31T17:32:00Z,89,70,1,2270,4,2013,2016
 tuckpro.com,tuck+pro,75.4,GoDaddy,Bid,1.0,0,2027-01-02T18:40:00Z,76,20,11,1268,8,2018,2025
 lettam.com,let+tam,75.3,GoDaddy,Bid,1.0,0,2027-01-08T19:50:00Z,377,20,10,1702,5,2021,2025
 hiseta.com,his+eta,74.9,GoDaddy,Bid,1.0,0,2027-01-04T17:22:00Z,186,20,9,1948,21,2002,2022
-withpool.com,with+pool,74.6,GoDaddy,Bid,1.0,0,2027-01-03T16:54:00Z,189,10,18,264,5,2010,2014
+withpool.com,with+pool,74.6,GoDaddy,Bid,1.0,0,2027-01-03T16:54:00Z,189,10,18,264,0,,
 cliffmas.com,cliff+mas,74.6,GoDaddy,Bid,1.0,0,2027-01-05T16:55:00Z,33,20,6,4696,13,2013,2025
 consortin.com,cons+or+tin,74.6,GoDaddy,Bid,1.0,0,2027-01-08T19:40:00Z,25,20,8,2137,6,2020,2025
 withsass.com,with+sass,74.5,GoDaddy,Bid,1.0,0,2027-01-06T17:00:00Z,137,20,8,1954,19,2007,2025
-trycortex.com,try+cortex,74.4,GoDaddy,Bid,1.0,1,2027-01-05T17:26:00Z,27,20,8,1894,0,2016,
+trycortex.com,try+cortex,74.4,GoDaddy,Bid,1.0,1,2027-01-05T17:26:00Z,27,20,8,1894,9,2016,2024
 staggin.com,stag+gin,74.4,GoDaddy,Bid,1.0,0,2027-01-06T20:31:00Z,121,20,8,1844,3,2023,2025
 andrewards.com,and+rewards,74.3,GoDaddy,Bid,1.0,0,2027-01-07T19:08:00Z,348,10,12,2088,11,2014,2024
 volvent.com,vol+vent,74.2,GoDaddy,Bid,1.0,0,2027-01-03T19:43:00Z,213,20,7,2320,23,2003,2025
 neonski.com,neon+ski,74.1,GoDaddy,Bid,1.0,0,2026-12-31T16:08:00Z,39,20,7,2252,16,2010,2025
 tingene.com,tin+gene,74.1,GoDaddy,Bid,1.0,0,2027-01-06T18:11:00Z,574,20,7,2275,21,2004,2024
 loadfun.com,load+fun,73.7,GoDaddy,Bid,1.0,0,2027-01-07T18:24:00Z,40,10,10,2772,16,2011,2026
-nottic.com,not+tic,73.7,GoDaddy,Bid,1.0,0,2027-01-07T19:02:00Z,327,20,7,1610,17,2008,2024
+nottic.com,not+tic,73.7,GoDaddy,Bid,1.0,0,2027-01-07T19:02:00Z,327,20,7,1610,0,2008,
 techlay.com,tech+lay,73.6,GoDaddy,Bid,1.0,0,2027-01-09T17:41:00Z,86,10,12,1252,12,2014,2025
 gincart.com,gin+cart,73.6,GoDaddy,BuyNow,40.0,0,2026-12-31T17:20:00Z,33,20,6,2267,0,,
 moldado.com,mold+ado,73.5,GoDaddy,Bid,1.0,0,2027-01-01T16:26:00Z,379,10,10,2447,8,2018,2025
@@ -115,7 +115,7 @@ calcourses.com,cal+courses,73.2,GoDaddy,BuyNow,40.0,0,2026-12-31T21:09:00Z,121,2
 eggtor.com,egg+tor,73.1,GoDaddy,Bid,1.0,0,2027-01-04T21:09:00Z,34,30,2,2374,2,2024,2025
 leerick.com,lee+rick,72.9,GoDaddy,Bid,1.0,0,2027-01-05T20:42:00Z,57,10,10,1596,14,2013,2026
 bidrev.com,bid+rev,72.9,GoDaddy,Bid,1.0,0,2027-01-08T20:39:00Z,43,10,9,2226,13,2006,2018
-opticled.com,optic+led,72.9,GoDaddy,Bid,1.0,0,2027-01-09T18:55:00Z,20,70,16,2373,13,2013,2025
+opticled.com,optic+led,72.9,GoDaddy,Bid,1.0,0,2027-01-09T18:55:00Z,20,70,16,2373,0,,
 sawtrain.com,saw+train,72.8,GoDaddy,Bid,1.0,0,2026-12-31T18:23:00Z,44,20,5,1755,10,2016,2025
 endalt.com,end+alt,72.7,GoDaddy,Bid,1.0,0,2027-01-09T19:21:00Z,342,20,4,2314,5,2021,2025
 battlesend.com,battle+send,72.5,GoDaddy,Bid,1.0,0,2027-01-01T17:09:00Z,54,20,4,2036,1,2013,2013
@@ -123,18 +123,18 @@ sitfor.com,sit+for,72.5,GoDaddy,Bid,1.0,0,2027-01-04T20:47:00Z,667,30,1,2237,16,
 lowpie.com,low+pie,72.2,GoDaddy,Bid,1.0,0,2027-01-05T18:05:00Z,50,20,3,2341,0,,
 buffcat.com,buff+cat,72.2,GoDaddy,Bid,1.0,1,2027-01-05T19:52:00Z,19,70,21,1321,15,2011,2025
 aimtom.com,aim+tom,72.1,GoDaddy,Bid,1.0,0,2027-01-02T18:53:00Z,22,40,10,2501,8,2018,2025
-ranchgold.com,ranch+gold,72.1,GoDaddy,Bid,1.0,0,2027-01-06T16:38:00Z,28,20,3,2269,5,2022,2026
+ranchgold.com,ranch+gold,72.1,GoDaddy,Bid,1.0,0,2027-01-06T16:38:00Z,28,20,3,2269,0,,
 onionplays.com,onion+plays,71.8,GoDaddy,Bid,1.0,0,2026-12-31T18:37:00Z,15,3600,7,1957,5,2021,2025
 hardmount.com,hard+mount,71.8,GoDaddy,Bid,1.0,0,2027-01-03T18:35:00Z,44,10,7,2173,19,2007,2025
 miniget.com,mini+get,71.7,GoDaddy,Bid,1.0,0,2027-01-06T21:17:00Z,24,20,6,2364,20,2006,2025
 perfumeboutique.com,perfume+boutique,71.7,GoDaddy,Bid,11.0,3,2027-01-05T16:20:00Z,38,0,24,7971,24,2003,2026
 genreps.com,gen+reps,71.7,GoDaddy,BuyNow,40.0,0,2026-12-31T19:49:00Z,18,260,18,295,19,2008,2026
 marbras.com,mar+bras,71.6,GoDaddy,Bid,1.0,0,2027-01-02T17:12:00Z,94,10,7,1817,14,2013,2026
-liptoo.com,lip+too,71.6,GoDaddy,BuyNow,11.0,0,2026-12-31T19:14:00Z,116,20,2,2111,0,2024,
-roseevents.com,rose+events,71.4,GoDaddy,Bid,1.0,0,2027-01-06T20:58:00Z,421,0,25,6126,0,,
+liptoo.com,lip+too,71.6,GoDaddy,BuyNow,11.0,0,2026-12-31T19:14:00Z,116,20,2,2111,1,2024,2024
+roseevents.com,rose+events,71.4,GoDaddy,Bid,1.0,0,2027-01-06T20:58:00Z,421,0,25,6126,25,2002,2026
 fornovel.com,for+novel,71.2,GoDaddy,Bid,1.0,0,2027-01-01T18:07:00Z,32,20,1,2314,2,2023,2024
 parkwaydentist.com,parkway+dentist,71.2,GoDaddy,Bid,1.0,0,2027-01-05T20:31:00Z,38,0,19,8064,5,2021,2025
-hoptoy.com,hop+toy,71.2,GoDaddy,Bid,1.0,0,2027-01-08T16:45:00Z,259,20,1,2335,0,,
+hoptoy.com,hop+toy,71.2,GoDaddy,Bid,1.0,0,2027-01-08T16:45:00Z,259,20,1,2335,0,2009,
 dinsell.com,din+sell,71.2,GoDaddy,BuyNow,40.0,0,2026-12-31T20:03:00Z,44,10,6,1878,4,2022,2025
 crewpath.com,crew+path,71.1,GoDaddy,Bid,1.0,0,2027-01-07T18:36:00Z,34,10,6,1795,14,2011,2024
 buckshe.com,buck+she,71.1,GoDaddy,Bid,1.0,0,2027-01-08T16:27:00Z,133,20,1,2246,14,2013,2026
@@ -155,36 +155,36 @@ coursedown.com,course+down,70.3,GoDaddy,Bid,1.0,0,2027-01-09T18:01:00Z,23,20,7,2
 alwayslucky.com,always+lucky,70.3,GoDaddy,Bid,25.0,8,2027-01-05T18:34:00Z,25,0,22,2707,25,2002,2026
 fashionconsul.com,fashion+consul,70.2,GoDaddy,Bid,1.0,0,2027-01-05T19:38:00Z,205,0,27,2463,23,2001,2023
 lunarind.com,lunar+ind,70.2,GoDaddy,Bid,1.0,0,2027-01-06T18:29:00Z,32,0,23,2445,23,2004,2026
-yourchimney.com,your+chimney,70.2,GoDaddy,Bid,1.0,1,2027-01-06T18:44:00Z,39,0,22,2535,22,2004,2025
+yourchimney.com,your+chimney,70.2,GoDaddy,Bid,1.0,1,2027-01-06T18:44:00Z,39,0,22,2535,0,2004,
 therapysalon.com,therapy+salon,70.2,GoDaddy,Bid,1.0,0,2027-01-08T18:25:00Z,41,0,22,2515,15,2011,2025
 marinesurveying.com,marine+surveying,70.2,GoDaddy,Bid,1.0,1,2027-01-08T19:44:00Z,123,0,25,2459,24,2002,2025
-houseblinds.com,house+blinds,70.2,GoDaddy,Bid,1.0,1,2027-01-08T19:57:00Z,26,0,24,2436,25,2001,2025
+houseblinds.com,house+blinds,70.2,GoDaddy,Bid,1.0,1,2027-01-08T19:57:00Z,26,0,24,2436,0,,
 riverjournal.com,river+journal,70.2,GoDaddy,Bid,1.0,0,2027-01-09T16:15:00Z,41,0,27,2592,21,2001,2021
 modernstyles.com,modern+styles,70.2,GoDaddy,Bid,11.0,4,2027-01-07T20:14:00Z,34,0,28,2515,11,2011,2021
 makesolutions.com,make+solutions,70.2,GoDaddy,Bid,30.0,3,2027-01-02T19:53:00Z,40,0,23,2509,21,2004,2024
-ministrypodcast.com,ministry+podcast,70.2,GoDaddy,BuyNow,40.0,0,2026-12-31T18:23:00Z,27,0,21,2514,0,2013,
-amenint.com,amen+int,70.1,GoDaddy,Bid,1.0,0,2026-12-31T18:44:00Z,36,0,28,2354,28,1999,2026
+ministrypodcast.com,ministry+podcast,70.2,GoDaddy,BuyNow,40.0,0,2026-12-31T18:23:00Z,27,0,21,2514,12,2013,2024
+amenint.com,amen+int,70.1,GoDaddy,Bid,1.0,0,2026-12-31T18:44:00Z,36,0,28,2354,0,,
 tallclub.com,tall+club,70.1,GoDaddy,Bid,1.0,0,2027-01-01T16:11:00Z,41,0,28,2343,27,1999,2025
-winechamp.com,wine+champ,70.1,GoDaddy,Bid,1.0,0,2027-01-01T16:37:00Z,27,0,21,2241,13,2013,2025
-aceofmaids.com,ace+of+maids,70.1,GoDaddy,Bid,1.0,1,2027-01-01T18:57:00Z,26,0,24,2274,24,2003,2026
+winechamp.com,wine+champ,70.1,GoDaddy,Bid,1.0,0,2027-01-01T16:37:00Z,27,0,21,2241,0,2013,
+aceofmaids.com,ace+of+maids,70.1,GoDaddy,Bid,1.0,1,2027-01-01T18:57:00Z,26,0,24,2274,0,2003,
 theybuy.com,they+buy,70.1,GoDaddy,Bid,1.0,1,2027-01-03T16:32:00Z,67,0,23,2275,14,2011,2024
-hoperenewed.com,hope+renewed,70.1,GoDaddy,Bid,1.0,1,2027-01-03T20:01:00Z,58,0,23,2320,0,2011,
+hoperenewed.com,hope+renewed,70.1,GoDaddy,Bid,1.0,1,2027-01-03T20:01:00Z,58,0,23,2320,15,2011,2025
 angelguidance.com,angel+guidance,70.1,GoDaddy,Bid,1.0,1,2027-01-03T21:20:00Z,32,0,21,2346,28,1999,2026
-hernbrothers.com,her+n+brothers,70.1,GoDaddy,Bid,1.0,0,2027-01-04T21:16:00Z,47,0,28,2300,27,1999,2025
+hernbrothers.com,her+n+brothers,70.1,GoDaddy,Bid,1.0,0,2027-01-04T21:16:00Z,47,0,28,2300,0,1999,
 lakeassociates.com,lake+associates,70.1,GoDaddy,Bid,1.0,0,2027-01-05T17:14:00Z,42,0,27,2343,24,2000,2023
 tradesweb.com,trades+web,70.1,GoDaddy,Bid,1.0,0,2027-01-05T17:46:00Z,36,0,29,2261,26,2001,2026
-centerfordental.com,center+for+dental,70.1,GoDaddy,Bid,1.0,0,2027-01-05T20:15:00Z,93,0,21,2393,0,,
-hearingclinics.com,hearing+clinics,70.1,GoDaddy,Bid,1.0,1,2027-01-06T17:25:00Z,56,0,29,2331,,,
-naturalblog.com,natural+blog,70.1,GoDaddy,Bid,1.0,0,2027-01-07T18:07:00Z,35,0,22,2334,,,
-leaseplans.com,lease+plans,70.1,GoDaddy,Bid,1.0,1,2027-01-07T19:12:00Z,88,0,24,2391,,,
-eonmedical.com,eon+medical,70.1,GoDaddy,Bid,1.0,0,2027-01-07T19:57:00Z,140,0,27,2345,,,
-northwestcomm.com,northwest+comm,70.1,GoDaddy,Bid,1.0,0,2027-01-07T19:58:00Z,87,0,27,2290,,,
-halesgroup.com,hales+group,70.1,GoDaddy,Bid,1.0,0,2027-01-07T20:24:00Z,173,0,30,2405,,,
-campusapartment.com,campus+apartment,70.1,GoDaddy,Bid,1.0,1,2027-01-08T16:05:00Z,68,0,27,2339,,,
-freecomedy.com,free+comedy,70.1,GoDaddy,Bid,1.0,1,2027-01-08T20:14:00Z,30,0,25,2274,,,
-keenmedia.com,keen+media,70.1,GoDaddy,Bid,1.0,0,2027-01-08T20:38:00Z,26,0,31,2383,,,
-aquaest.com,aqua+est,70.1,GoDaddy,Bid,1.0,0,2027-01-08T21:06:00Z,79,0,25,2304,,,
-agapeconsult.com,agape+consult,70.1,GoDaddy,Bid,1.0,0,2027-01-09T21:03:00Z,49,0,23,2256,,,
+centerfordental.com,center+for+dental,70.1,GoDaddy,Bid,1.0,0,2027-01-05T20:15:00Z,93,0,21,2393,15,2011,2025
+hearingclinics.com,hearing+clinics,70.1,GoDaddy,Bid,1.0,1,2027-01-06T17:25:00Z,56,0,29,2331,29,1998,2026
+naturalblog.com,natural+blog,70.1,GoDaddy,Bid,1.0,0,2027-01-07T18:07:00Z,35,0,22,2334,15,2011,2025
+leaseplans.com,lease+plans,70.1,GoDaddy,Bid,1.0,1,2027-01-07T19:12:00Z,88,0,24,2391,26,2001,2026
+eonmedical.com,eon+medical,70.1,GoDaddy,Bid,1.0,0,2027-01-07T19:57:00Z,140,0,27,2345,1,2024,2024
+northwestcomm.com,northwest+comm,70.1,GoDaddy,Bid,1.0,0,2027-01-07T19:58:00Z,87,0,27,2290,28,1999,2026
+halesgroup.com,hales+group,70.1,GoDaddy,Bid,1.0,0,2027-01-07T20:24:00Z,173,0,30,2405,28,1999,2026
+campusapartment.com,campus+apartment,70.1,GoDaddy,Bid,1.0,1,2027-01-08T16:05:00Z,68,0,27,2339,26,2000,2025
+freecomedy.com,free+comedy,70.1,GoDaddy,Bid,1.0,1,2027-01-08T20:14:00Z,30,0,25,2274,19,2001,2019
+keenmedia.com,keen+media,70.1,GoDaddy,Bid,1.0,0,2027-01-08T20:38:00Z,26,0,31,2383,16,1996,2011
+aquaest.com,aqua+est,70.1,GoDaddy,Bid,1.0,0,2027-01-08T21:06:00Z,79,0,25,2304,23,2003,2025
+agapeconsult.com,agape+consult,70.1,GoDaddy,Bid,1.0,0,2027-01-09T21:03:00Z,49,0,23,2256,2,2003,2004
 mewebb.com,mew+ebb,70.1,GoDaddy,BuyNow,5.0,0,2026-12-31T19:42:00Z,58,0,21,2372,,,
 bakeryservices.com,bakery+services,70.1,GoDaddy,Bid,13.0,3,2027-01-07T16:15:00Z,33,0,28,2377,,,
 uniqueadv.com,unique+adv,70.1,GoDaddy,BuyNow,30.0,0,2026-12-31T18:59:00Z,101,0,22,2333,,,
@@ -219,28 +219,28 @@ pharmacyoutlet.com,pharmacy+outlet,69.7,GoDaddy,Bid,1.0,0,2027-01-05T18:50:00Z,2
 buffalone.com,buff+alone,69.7,GoDaddy,Bid,1.0,0,2027-01-06T17:13:00Z,125,10,3,1880,,,
 vextensions.com,vex+tensions,69.7,GoDaddy,Bid,1.0,0,2027-01-08T20:03:00Z,25,0,19,2568,,,
 dataconsultancy.com,data+consultancy,69.7,GoDaddy,Bid,1.0,0,2027-01-08T20:28:00Z,103,0,24,1647,,,
-pigauto.com,pig+auto,55.5,Dynadot,,8.99,2,2027/01/02 11:26 PST,51,0,11,0,1,2012,2012
+pigauto.com,pig+auto,55.5,Dynadot,,12.99,6,2027/01/02 11:26 PST,51,0,11,0,1,2012,2012
 mydeliveries.com,my+deliveries,53.2,Dynadot,,1.0,1,2027/01/20 08:00 PST,29,0,0,11,20,2005,2024
+carvibes.com,car+vibes,50.0,Dynadot,,1.0,0,2027/01/26 08:00 PST,29,0,0,0,22,2001,2022
 repset.com,rep+set,50.0,Dynadot,,1.0,0,2027/01/21 08:00 PST,26,0,0,0,21,2001,2021
 mayspace.com,may+space,46.6,Dynadot,,7.99,0,2027/01/03 11:20 PST,15,0,21,162,21,2004,2024
-goalstore.com,goal+store,38.1,Dynadot,,7.99,0,2027/01/02 12:15 PST,13,0,22,4,21,2002,2022
+goalstore.com,goal+store,38.1,Dynadot,,7.99,1,2027/01/02 12:15 PST,13,0,22,4,21,2002,2022
 viewbase.com,view+base,37.9,Dynadot,,1.0,1,2027/01/21 08:00 PST,15,0,0,413,27,2000,2026
-zenithrange.com,zenith+range,36.0,Dynadot,,1.0,1,2027/01/01 08:00 PST,18,0,0,0,0,,
+zenithrange.com,zenith+range,36.0,Dynadot,,4.0,4,2027/01/01 08:00 PST,18,0,0,0,0,,
 bishoproad.com,bishop+road,35.0,Dynadot,,7.0,0,2027/01/02 13:27 PST,17,0,2,0,15,2011,2025
 hackear.com,hack+ear,33.5,Dynadot,,1.56,1,2027/01/23 08:00 PST,13,0,0,323,22,2003,2024
-visionbrands.com,vision+brands,33.0,Dynadot,,15.99,9,2027/01/01 11:09 PST,15,0,6,0,24,2001,2024
 talekin.com,tale+kin,32.5,Dynadot,,7.99,1,2027/01/09 12:00 PST,16,0,1,0,4,2021,2024
-coldsend.com,cold+send,32.3,Dynadot,,1.0,0,2027/01/19 08:00 PST,15,0,0,5,15,2011,2025
 corticalmesh.com,cortical+mesh,30.0,Dynadot,,1.0,0,2027/01/15 08:00 PST,15,0,0,0,1,2024,2024
 audiowizard.com,audio+wizard,29.8,Dynadot,,31.0,11,2027/01/15 08:00 PST,14,0,0,3,25,2002,2026
 goneawol.com,gone+awol,29.4,Dynadot,,7.99,1,2027/01/02 09:17 PST,6,0,27,288,25,2001,2025
 seekwave.com,seek+wave,28.6,Dynadot,,1.0,1,2027/01/15 08:00 PST,12,0,0,34,25,2002,2026
 boldnova.com,bold+nova,28.5,Dynadot,,7.99,0,2027/01/03 11:09 PST,13,0,5,0,8,2018,2025
-gridsummit.com,grid+summit,28.3,Dynadot,,1.0,0,2027/01/18 08:00 PST,10,0,0,588,error,,
-memeslot.com,meme+slot,25.8,Dynadot,,1.0,0,2027/01/24 08:00 PST,12,0,0,3,1,2025,2025
-metsky.com,met+sky,25.4,Dynadot,,1.0,1,2027/01/17 08:00 PST,8,0,0,1395,20,2007,2026
+gridsummit.com,grid+summit,28.3,Dynadot,,1.0,0,2027/01/18 08:00 PST,10,0,0,588,23,2004,2026
+jaysgame.com,jays+game,26.3,Dynadot,,7.99,0,2027/01/03 16:00 PST,12,0,1,3,error,,
+memeslot.com,meme+slot,25.8,Dynadot,,1.0,0,2027/01/24 08:00 PST,12,0,0,3,0,,
+metsky.com,met+sky,25.4,Dynadot,,1.0,1,2027/01/17 08:00 PST,8,0,0,1395,0,2007,
 coinclarity.com,coin+clarity,25.1,Dynadot,,3.0,3,2027/01/23 08:00 PST,7,0,0,4912,10,2017,2026
-netequality.com,net+equality,24.7,Dynadot,,7.99,0,2027/01/01 09:07 PST,4,0,22,164,20,2007,2026
+netequality.com,net+equality,24.7,Dynadot,,7.99,1,2027/01/01 09:07 PST,4,0,22,164,20,2007,2026
 bitcoinheating.com,bitcoin+heating,24.5,Dynadot,,1.0,0,2027/01/17 08:00 PST,11,0,0,6,4,2018,2021
 aquadiamond.com,aqua+diamond,24.0,Dynadot,,1.0,1,2027/01/11 08:00 PST,12,0,0,0,23,2003,2025
 adobepro.com,adobe+pro,24.0,Dynadot,,1.0,0,2027/01/02 16:00 PST,12,0,0,0,28,1999,2026
@@ -248,17 +248,21 @@ shortish.com,shortish,23.9,Dynadot,,1.0,0,2027/01/22 08:00 PST,9,0,0,1,17,2005,2
 antiherpes.com,anti+herpes,23.8,Dynadot,,7.99,0,2027/01/02 12:52 PST,5,0,21,17,24,2001,2024
 plannor.com,plan+nor,22.9,Dynadot,,1.0,0,2027/01/18 08:00 PST,11,0,0,1,16,2011,2026
 kidskits.com,kid+skits,22.5,Dynadot,,1.0,0,2027/01/24 08:00 PST,10,0,0,6,24,2000,2023
+titaniumhosting.com,titanium+hosting,22.1,Dynadot,,7.99,0,2027/01/04 12:09 PST,2,0,16,2361,25,2001,2025
 shelfbound.com,shelf+bound,21.7,Dynadot,,1.0,0,2027/01/05 08:00 PST,6,0,0,1702,16,2011,2026
+vantrailer.com,van+trailer,21.4,Dynadot,,43.6,1,2027/01/05 11:00 PST,5,0,24,2,23,2002,2024
 lookupnovel.com,lookup+novel,20.9,Dynadot,,1.0,0,2027/01/23 08:00 PST,2,0,0,420757,0,,
+circleofexperts.com,circle+of+experts,20.6,Dynadot,,7.99,0,2027/01/03 16:00 PST,9,0,1,4,24,2003,2026
 kineticrange.com,kinetic+range,20.5,Dynadot,,7.99,0,2027/01/01 10:15 PST,10,0,1,0,11,2015,2025
 hellofest.com,hello+fest,20.2,Dynadot,,1.0,0,2027/01/13 08:00 PST,3,0,0,52488,17,2009,2025
 fortuneluck.com,fortune+luck,20.0,Dynadot,,1.0,0,2027/01/17 08:00 PST,10,0,0,0,13,2010,2022
-pumpcenters.com,pump+centers,20.0,Dynadot,,1.0,0,2027/01/21 08:00 PST,2,0,0,222325,0,2010,
-havethe.com,have+the,20.0,Dynadot,,7.99,0,2027/01/02 16:00 PST,5,0,20,0,0,2013,
+pumpcenters.com,pump+centers,20.0,Dynadot,,1.0,0,2027/01/21 08:00 PST,2,0,0,222325,0,,
+havethe.com,have+the,20.0,Dynadot,,7.99,0,2027/01/02 16:00 PST,5,0,20,0,14,2013,2026
 demopilot.com,demo+pilot,20.0,Dynadot,,14.0,14,2027/01/15 08:00 PST,10,0,0,0,14,2005,2018
 yokeandzoom.com,yoke+and+zoom,19.9,Dynadot,,1.0,0,2027/01/10 08:00 PST,2,0,0,203837,21,2001,2021
 hackthecode.com,hack+the+code,19.8,Dynadot,,1.0,1,2027/01/04 08:00 PST,9,0,0,3,21,2005,2025
 serverdock.com,server+dock,19.8,Dynadot,,1.0,0,2027/01/24 08:00 PST,9,0,0,3,19,2008,2026
+woodsplace.com,woods+place,19.7,Dynadot,,45.0,1,2027/01/04 14:30 PST,3,0,21,16,15,2011,2025
 oppositionnews.com,opposition+news,19.5,Dynadot,,8.0,0,2027/01/01 12:37 PST,4,0,1,4690,17,2009,2025
 healthheal.com,health+heal,19.4,Dynadot,,1.0,1,2027/01/14 08:00 PST,9,0,0,2,24,2003,2026
 cheatplaza.com,cheat+plaza,19.4,Dynadot,,7.99,0,2027/01/01 11:34 PST,3,0,25,13,17,2004,2020
@@ -266,66 +270,64 @@ wagworld.com,wag+world,19.2,Dynadot,,1.0,0,2027/01/25 08:00 PST,7,0,0,55,27,2000
 liftstocks.com,lift+stocks,19.0,Dynadot,,7.99,0,2027/01/07 12:00 PST,2,0,1,69665,4,2022,2025
 prettything.com,pretty+thing,18.9,Dynadot,,1.0,1,2027/01/19 08:00 PST,9,0,0,1,25,2001,2025
 vanishmail.com,vanish+mail,18.6,Dynadot,,1.0,0,2027/01/23 08:00 PST,7,0,0,34,25,2001,2025
+heldclose.com,held+close,18.5,Dynadot,,7.99,1,2027/01/03 16:00 PST,9,0,1,0,19,2007,2025
 agencymethod.com,agency+method,18.5,Dynadot,,7.99,0,2027/01/02 12:00 PST,6,0,13,0,5,2021,2025
+screencastle.com,screen+castle,18.5,Dynadot,,7.99,0,2027/01/04 11:55 PST,2,0,9,2126,18,2009,2026
 stonemarsh.com,stone+marsh,18.5,Dynadot,,7.99,0,2027/01/03 16:00 PST,9,0,1,0,1,2021,2021
 wrestlingarena.com,wrestling+arena,18.5,Dynadot,,7.99,0,2027/01/01 11:02 PST,3,0,24,6,27,1999,2025
 blushandlace.com,blush+and+lace,18.4,Dynadot,,7.99,0,2027/01/01 09:46 PST,5,0,14,2,15,2012,2026
-aimsos.com,aim+sos,18.1,Dynadot,,1.0,0,2027/01/01 16:00 PST,8,0,0,4,8,2014,2021
+aimsos.com,aim+sos,18.1,Dynadot,,1.0,1,2027/01/01 16:00 PST,8,0,0,4,8,2014,2021
 brightfinds.com,bright+finds,18.0,Dynadot,,1.0,0,2027/01/16 08:00 PST,9,0,0,0,15,2011,2025
+meetsim.com,meet+sim,18.0,Dynadot,,7.99,0,2027/01/10 12:00 PST,4,0,21,0,16,2010,2025
 promptcamp.com,prompt+camp,18.0,Dynadot,,7.99,0,2027/01/07 12:00 PST,8,0,4,0,2,2024,2025
 templatetrain.com,template+train,17.9,Dynadot,,7.99,0,2027/01/02 11:22 PST,2,0,5,6251,15,2007,2021
 hearthnook.com,hearth+nook,17.6,Dynadot,,1.0,0,2027/01/03 08:00 PST,6,0,0,71,1,2024,2024
-protectparadise.com,protect+paradise,17.6,Dynadot,,1.0,0,2027/01/20 08:00 PST,5,0,0,340,0,2002,
+protectparadise.com,protect+paradise,17.6,Dynadot,,1.0,0,2027/01/20 08:00 PST,5,0,0,340,23,2002,2024
+twicemore.com,twice+more,17.5,Dynadot,,7.99,0,2027/01/03 11:55 PST,4,0,19,0,13,2009,2021
 binnace.com,bin+n+ace,17.4,Dynadot,,1.26,0,2027/01/16 08:00 PST,8,0,0,2,0,,
 bizarreslot.com,bizarre+slot,17.4,Dynadot,,7.99,0,2027/01/01 09:13 PST,8,0,1,1,0,,
-bowlingchampion.com,bowling+champion,17.3,Dynadot,,49.0,0,2026/12/31 14:30 PST,2,0,23,12,17,2002,2018
 pawsandpines.com,paws+and+pines,17.1,Dynadot,,1.0,0,2027/01/19 08:00 PST,6,0,0,51,11,2016,2026
+bestinfest.com,best+infest,17.1,Dynadot,,7.99,0,2027/01/11 12:00 PST,2,0,20,10,18,2007,2024
 captaintasting.com,captain+tasting,17.1,Dynadot,,7.99,0,2027/01/02 11:44 PST,2,0,12,224,11,2015,2025
+auraswap.com,aura+swap,17.0,Dynadot,,7.99,0,2027/01/09 12:00 PST,8,0,2,0,2,2024,2025
+deepscent.com,deep+scent,17.0,Dynadot,,7.99,0,2027/01/11 12:00 PST,7,0,6,0,0,,
 colorfuldays.com,colorful+days,16.9,Dynadot,,1.0,0,2027/01/23 08:00 PST,8,0,0,1,22,2004,2025
 gaytrans.com,gay+trans,16.9,Dynadot,,1.0,0,2027/01/15 08:00 PST,3,0,0,4166,28,1999,2026
-booktopus.com,book+to+pus,16.9,Dynadot,,7.99,0,2027/01/01 11:07 PST,6,0,7,2,26,2001,2026
+booktopus.com,book+to+pus,16.9,Dynadot,,24.0,3,2027/01/01 11:07 PST,6,0,7,2,0,2001,
 renalinfo.com,renal+info,16.8,Dynadot,,7.99,0,2027/01/08 12:00 PST,2,0,10,391,23,2004,2026
-herbfree.com,herb+free,16.5,Dynadot,,7.99,1,2027/01/01 12:00 PST,8,0,1,0,6,2016,2021
+helixplexus.com,helix+plexus,16.5,Dynadot,,5.0,0,2027/01/03 14:30 PST,8,0,1,0,0,,
 webmasterdiary.com,webmaster+diary,16.5,Dynadot,,7.99,0,2027/01/03 11:02 PST,4,0,17,0,20,2005,2024
+herbfree.com,herb+free,16.5,Dynadot,,14.12,4,2027/01/01 12:00 PST,8,0,1,0,6,2016,2021
+candidcode.com,candid+code,16.4,Dynadot,,7.99,0,2027/01/04 16:00 PST,6,0,3,8,19,2007,2025
+petercash.com,peter+cash,16.4,Dynadot,,7.99,0,2027/01/03 11:31 PST,3,0,19,1,21,2004,2024
+voltupload.com,volt+upload,16.4,Dynadot,,7.99,0,2027/01/04 09:20 PST,2,0,5,1988,5,2022,2026
 atomdriving.com,atom+driving,16.1,Dynadot,,7.99,0,2027/01/08 12:00 PST,2,0,1,7207,11,2011,2021
 thrillercloud.com,thriller+cloud,16.1,Dynadot,,7.99,0,2027/01/02 09:37 PST,2,0,13,71,13,2014,2026
 qualitycoats.com,quality+coats,16.0,Dynadot,,1.0,0,2027/01/23 08:00 PST,8,0,0,0,25,2001,2025
+workingservice.com,working+service,16.0,Dynadot,,1.0,0,2027/01/26 08:00 PST,8,0,0,0,19,2007,2025
 reducemyweight.com,reduce+my+weight,16.0,Dynadot,,7.99,0,2027/01/06 11:25 PST,3,0,23,0,20,2003,2022
 prosperforge.com,prosper+forge,15.9,Dynadot,,7.99,1,2027/01/02 16:00 PST,7,0,1,2,2,2024,2025
 rankboss.com,rank+boss,15.6,Dynadot,,1.0,0,2027/01/21 08:00 PST,5,0,0,70,19,2008,2026
 beautylyrics.com,beauty+lyrics,15.6,Dynadot,,7.99,0,2027/01/06 09:29 PST,3,0,1,1040,17,2010,2026
+dualcut.com,dual+cut,15.5,Dynadot,,7.99,0,2027/01/11 12:00 PST,3,0,19,0,13,2010,2022
 facebrands.com,face+brands,15.5,Dynadot,,7.99,0,2027/01/02 11:31 PST,3,0,19,0,17,2009,2025
+quotedelivery.com,quote+delivery,15.5,Dynadot,,7.99,0,2027/01/04 10:18 PST,3,0,19,0,0,,
 loopedgoods.com,looped+goods,15.5,Dynadot,,27.0,0,2027/01/02 14:30 PST,2,0,12,66,4,2018,2021
 votethedream.com,vote+the+dream,15.4,Dynadot,,1.0,0,2027/01/22 08:00 PST,6,0,0,13,7,2020,2026
 bitentry.com,bit+entry,15.4,Dynadot,,7.99,0,2027/01/05 12:00 PST,4,0,13,1,2,2024,2025
 airbornebook.com,airborne+book,15.0,Dynadot,,7.99,0,2027/01/01 09:05 PST,2,0,3,1457,4,2023,2026
 pornotitan.com,porno+titan,15.0,Dynadot,,7.99,0,2027/01/02 12:23 PST,3,0,18,0,11,2014,2024
+tradespulse.com,trades+pulse,15.0,Dynadot,,7.99,0,2027/01/03 09:11 PST,7,0,2,0,4,2022,2025
 admiralofficial.com,admiral+official,14.9,Dynadot,,1.0,0,2027/01/03 08:00 PST,4,0,0,193,9,2016,2024
-golflockers.com,golf+lockers,14.9,Dynadot,,1.0,0,2027/01/02 08:00 PST,7,0,0,1,23,2004,2026
-armyposters.com,army+posters,14.9,Dynadot,,7.99,0,2027/01/02 11:18 PST,2,0,25,1,15,2011,2025
-coastergrotto.com,coaster+grotto,14.8,Dynadot,,1.0,0,2027/01/22 08:00 PST,3,0,0,835,25,2002,2026
-hubposts.com,hub+posts,14.6,Dynadot,,1.0,0,2027/01/04 16:00 PST,4,0,0,161,15,2012,2026
-ponyproducts.com,pony+products,14.5,Dynadot,,1.0,0,2027/01/04 08:00 PST,6,0,0,6,23,2004,2026
-jetsensor.com,jet+sensor,14.5,Dynadot,,7.99,1,2027/01/01 12:00 PST,4,0,13,0,2,2018,2019
-reisplan.com,reis+plan,14.5,Dynadot,,7.99,0,2027/01/07 12:00 PST,7,0,1,0,24,2001,2024
-tapelog.com,tape+log,14.5,Dynadot,,7.99,0,2027/01/01 12:00 PST,7,0,1,0,9,2003,2011
-templatehome.com,template+home,14.5,Dynadot,,26.0,25,2027/01/02 08:00 PST,6,0,0,6,25,2002,2026
-gallerybee.com,gallery+bee,14.3,Dynadot,,1.0,0,2027/01/05 08:00 PST,3,0,0,564,14,2013,2026
-landingart.com,landing+art,14.3,Dynadot,,7.99,0,2027/01/02 09:50 PST,4,0,2,57,17,2010,2026
-pastenet.com,pas+tenet,14.3,Dynadot,,7.99,0,2027/01/05 12:00 PST,3,0,7,40,0,,
-safetymatches.com,safety+matches,14.1,Dynadot,,1.0,0,2027/01/18 08:00 PST,6,0,0,4,26,2001,2026
-pythonwork.com,python+work,14.1,Dynadot,,7.99,0,2027/01/01 09:26 PST,3,0,12,4,2,2024,2025
-crimehistory.com,crime+history,14.0,Dynadot,,1.0,0,2027/01/22 08:00 PST,7,0,0,0,25,2001,2025
-deluxeboutique.com,deluxe+boutique,14.0,Dynadot,,1.0,0,2027/01/23 08:00 PST,7,0,0,0,24,2001,2024
-elitecontent.com,elite+content,14.0,Dynadot,,1.0,0,2027/01/14 08:00 PST,7,0,0,0,21,2006,2026
-kissandsmile.com,kiss+and+smile,14.0,Dynadot,,1.0,0,2027/01/03 16:00 PST,7,0,0,0,1,2004,2004
 gaingift.com,gain+gift,90.6,DropCatch,PreRelease (price on site),,,2027-01-01,33,0,0,0,10,2002,2011
 roomserver.com,room+server,83.2,DropCatch,PrivateSeller (price on site),,,2027-01-05,21,0,0,0,14,2005,2018
+bitsrent.com,bits+rent,60.4,DropCatch,PrivateSeller (price on site),,,2027-01-04,12,0,0,0,6,2021,2026
 goodcube.com,good+cube,57.2,DropCatch,Dropped (price on site),,,2027-01-04,9,0,0,0,6,2020,2025
 likeloyalty.com,like+loyalty,56.1,DropCatch,PreRelease (price on site),,,2027-01-01,8,0,0,0,1,2013,2013
 doglevel.com,dog+level,55.1,DropCatch,PreRelease (price on site),,,2027-01-07,5,0,0,0,1,2011,2011
 facemeat.com,face+meat,53.0,DropCatch,PrivateSeller (price on site),,,2027-01-01,5,0,0,0,2,2009,2010
-dementiadisease.com,dementia+disease,51.8,DropCatch,PreRelease (price on site),,,2027-01-07,9,0,0,0,10,2007,2016
+dementiadisease.com,dementia+disease,51.8,DropCatch,PreRelease (price on site),,,2027-01-07,9,0,0,0,0,2007,
+eventalpha.com,event+alpha,51.1,DropCatch,Dropped (price on site),,,2027-01-01,6,0,0,0,26,2001,2026
 legson.com,leg+son,50.9,DropCatch,PreRelease (price on site),,,2027-01-01,4,0,0,0,14,2004,2017
 overseasfly.com,overseas+fly,48.9,DropCatch,PrivateSeller (price on site),,,2027-01-06,6,0,0,0,1,2024,2024
 trackingshare.com,tracking+share,48.4,DropCatch,PrivateSeller (price on site),,,2027-01-14,5,0,0,0,6,2011,2016
@@ -334,10 +336,10 @@ pointdays.com,point+days,47.3,DropCatch,PrivateSeller (price on site),,,2027-01-
 caremylife.com,care+my+life,47.0,DropCatch,Dropped (price on site),,,2027-01-05,0,0,0,0,0,,
 basedstory.com,based+story,46.8,DropCatch,PreRelease (price on site),,,2027-01-01,0,0,0,0,9,2017,2025
 playcourt.com,play+court,46.8,DropCatch,Dropped (price on site),,,2027-01-01,0,0,0,0,0,,
-bodynlife.com,body+n+life,46.8,DropCatch,PreRelease (price on site),,,2027-01-08,0,0,0,0,12,2011,2022
+bodynlife.com,body+n+life,46.8,DropCatch,PreRelease (price on site),,,2027-01-08,0,0,0,0,error,,
 coursename.com,course+name,46.7,DropCatch,PrivateSeller (price on site),,,2027-01-04,0,0,0,0,14,2011,2024
-likesupport.com,like+support,46.7,DropCatch,PreRelease (price on site),,,2027-01-05,0,0,0,0,error,,
-readandtell.com,read+and+tell,46.7,DropCatch,PrivateSeller (price on site),,,2027-01-11,0,0,0,0,16,2010,2025
+likesupport.com,like+support,46.7,DropCatch,PreRelease (price on site),,,2027-01-05,0,0,0,0,11,2014,2024
+readandtell.com,read+and+tell,46.7,DropCatch,PrivateSeller (price on site),,,2027-01-11,0,0,0,0,0,2010,
 soonopen.com,soon+open,46.6,DropCatch,PrivateSeller (price on site),,,2027-01-01,0,0,0,0,6,2013,2018
 loveearn.com,love+earn,46.5,DropCatch,PreRelease (price on site),,,2027-01-05,2,0,0,0,12,2006,2017
 maybengroup.com,maybe+n+group,46.5,DropCatch,PreRelease (price on site),,,2027-01-06,0,0,0,0,14,2004,2017
@@ -347,8 +349,6 @@ careonhand.com,care+on+hand,46.5,DropCatch,PreRelease (price on site),,,2027-01-
 sureshort.com,sure+short,46.4,DropCatch,Dropped (price on site),,,2027-01-04,0,0,0,0,25,2001,2025
 gymorder.com,gym+order,46.2,DropCatch,PreRelease (price on site),,,2027-01-01,2,0,0,0,12,2010,2021
 bodyandwork.com,body+and+work,46.2,DropCatch,PrivateSeller (price on site),,,2027-01-01,0,0,0,0,17,2009,2025
-gameeyes.com,game+eyes,46.2,DropCatch,PreRelease (price on site),,,2027-01-08,0,0,0,0,0,,
-telleyes.com,tell+eyes,46.2,DropCatch,PreRelease (price on site),,,2027-01-08,0,0,0,0,2,2018,2019
 johnpick.com,john+pick,94.9,DropCatch,DropCatch backorder $59 (pending delete),59,,2027-01-01,50,0,0,0,16,2010,2025
 formsale.com,form+sale,94.1,DropCatch,DropCatch backorder $59 (pending delete),59,,2027-01-01,101,0,0,0,12,2004,2015
 hourfund.com,hour+fund,92.6,DropCatch,DropCatch backorder $59 (pending delete),59,,2027-01-03,58,0,0,0,1,2019,2019
@@ -367,7 +367,11 @@ lawlunch.com,law+lunch,49.2,DropCatch,DropCatch backorder $59 (pending delete),5
 novelrun.com,novel+run,49.2,DropCatch,DropCatch backorder $59 (pending delete),59,,2027-01-03,3,0,0,0,7,2018,2024
 oralseek.com,oral+seek,49.0,DropCatch,DropCatch backorder $59 (pending delete),59,,2027-01-04,6,0,0,0,1,2004,2004
 badfree.com,bad+free,47.9,DropCatch,DropCatch backorder $59 (pending delete),59,,2027-01-04,0,0,0,0,17,2010,2026
+weekbig.com,week+big,47.9,DropCatch,DropCatch backorder $59 (pending delete),59,,2027-01-05,0,0,0,0,2,2022,2023
 casehigh.com,case+high,47.6,DropCatch,DropCatch backorder $59 (pending delete),59,,2027-01-03,0,0,0,0,5,2021,2025
+doordebt.com,door+debt,47.4,DropCatch,DropCatch backorder $59 (pending delete),59,,2027-01-05,3,0,0,0,0,,
+dayshit.com,days+hit,47.3,DropCatch,DropCatch backorder $59 (pending delete),59,,2027-01-05,0,0,0,0,0,,
+hopelong.com,hope+long,47.3,DropCatch,DropCatch backorder $59 (pending delete),59,,2027-01-05,0,0,0,0,0,2004,
 newmypay.com,new+my+pay,47.1,DropCatch,DropCatch backorder $59 (pending delete),59,,2027-01-01,0,0,0,0,0,,
 partyago.com,party+ago,47.1,DropCatch,DropCatch backorder $59 (pending delete),59,,2027-01-02,0,0,0,0,0,,
 wowpump.com,wow+pump,47.1,DropCatch,DropCatch backorder $59 (pending delete),59,,2027-01-03,4,0,0,0,1,2018,2018
@@ -377,13 +381,15 @@ newtomusic.com,new+to+music,47.0,DropCatch,DropCatch backorder $59 (pending dele
 helpincare.com,help+in+care,47.0,DropCatch,DropCatch backorder $59 (pending delete),59,,2027-01-04,0,0,0,0,0,,
 lotcut.com,lot+cut,46.9,DropCatch,DropCatch backorder $59 (pending delete),59,,2027-01-03,0,0,0,0,1,2022,2022
 careyoung.com,care+young,46.9,DropCatch,DropCatch backorder $59 (pending delete),59,,2027-01-03,0,0,0,0,22,2004,2025
-othersjob.com,others+job,46.9,DropCatch,DropCatch backorder $59 (pending delete),59,,2027-01-04,0,0,0,0,1,2024,2024
+othersjob.com,others+job,46.9,DropCatch,DropCatch backorder $59 (pending delete),59,,2027-01-04,0,0,0,0,0,2024,
+causenew.com,cause+new,46.9,DropCatch,DropCatch backorder $59 (pending delete),59,,2027-01-05,0,0,0,0,0,,
 comingjob.com,coming+job,46.8,DropCatch,DropCatch backorder $59 (pending delete),59,,2027-01-02,0,0,0,0,25,2001,2025
 moneymycar.com,money+my+car,46.8,DropCatch,DropCatch backorder $59 (pending delete),59,,2027-01-03,0,0,0,0,1,2021,2021
 payingame.com,pay+in+game,46.8,DropCatch,DropCatch backorder $59 (pending delete),59,,2027-01-03,0,0,0,0,4,2018,2021
 sixlong.com,six+long,46.8,DropCatch,DropCatch backorder $59 (pending delete),59,,2027-01-03,0,0,0,0,12,2008,2019
 gettingcar.com,getting+car,46.8,DropCatch,DropCatch backorder $59 (pending delete),59,,2027-01-04,0,0,0,0,5,2018,2022
-tokenfreedom.com,token+freedom,46.8,DropCatch,DropCatch backorder $59 (pending delete),59,,2027-01-04,6,0,0,0,0,,
+tokenfreedom.com,token+freedom,46.8,DropCatch,DropCatch backorder $59 (pending delete),59,,2027-01-04,6,0,0,0,6,2018,2023
+foodlater.com,food+later,46.8,DropCatch,DropCatch backorder $59 (pending delete),59,,2027-01-05,0,0,0,0,2,2024,2025
 beforestart.com,before+start,46.7,DropCatch,DropCatch backorder $59 (pending delete),59,,2027-01-01,0,0,0,0,1,2025,2025
 greatonteam.com,great+on+team,46.7,DropCatch,DropCatch backorder $59 (pending delete),59,,2027-01-01,0,0,0,0,0,,
 orderonlive.com,order+on+live,46.7,DropCatch,DropCatch backorder $59 (pending delete),59,,2027-01-02,0,0,0,0,5,2021,2025
@@ -393,9 +399,3 @@ jobformoney.com,job+for+money,46.7,DropCatch,DropCatch backorder $59 (pending de
 believegame.com,believe+game,46.7,DropCatch,DropCatch backorder $59 (pending delete),59,,2027-01-03,0,0,0,0,13,2013,2025
 teamnage.com,team+n+age,46.7,DropCatch,DropCatch backorder $59 (pending delete),59,,2027-01-04,0,0,0,0,6,2011,2016
 worknnumber.com,work+n+number,46.7,DropCatch,DropCatch backorder $59 (pending delete),59,,2027-01-04,0,0,0,0,2,2021,2022
-postorcall.com,post+or+call,46.6,DropCatch,DropCatch backorder $59 (pending delete),59,,2027-01-03,0,0,0,0,15,2011,2025
-newsdeath.com,news+death,46.5,DropCatch,DropCatch backorder $59 (pending delete),59,,2027-01-01,0,0,0,0,11,2009,2019
-lovetostory.com,love+to+story,46.5,DropCatch,DropCatch backorder $59 (pending delete),59,,2027-01-01,0,0,0,0,0,,
-harvestthegood.com,harvest+the+good,46.5,DropCatch,DropCatch backorder $59 (pending delete),59,,2027-01-02,4,0,0,0,6,2018,2023
-waittoday.com,wait+today,46.5,DropCatch,DropCatch backorder $59 (pending delete),59,,2027-01-03,0,0,0,0,0,,
-menandmind.com,men+and+mind,46.5,DropCatch,DropCatch backorder $59 (pending delete),59,,2027-01-04,0,0,0,0,1,2023,2023
